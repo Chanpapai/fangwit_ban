@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FANGWIT BAND | วงโยธวาทิตโรงเรียนฝางวิทยายน</title>
+<meta name="description" content="เว็บไซต์ทางการของ FANGWITTAYAYON SCHOOL MARCHING BAND ข่าวสาร กิจกรรม สมาชิก และรับสมัครสมาชิกใหม่">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,500;1,700;1,800&family=Noto+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0b2a7a;--b:#1d4fd8;--s:#eaf2ff;--g:#c9a24a;--t:#0f172a;--m:#5b6678;--l:#dbe4f3}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.7 'Noto Sans Thai',system-ui,sans-serif;color:var(--t);background:#fff}
+h1,h2,h3,.logo{font-family:Kanit,'Noto Sans Thai',sans-serif;color:var(--n);line-height:1.25;margin:0 0 .5em}
+h1{font-size:clamp(2rem,6vw,3.4rem);font-style:italic;font-weight:800}h2{font-size:1.5rem;font-weight:500}h3{font-size:1.15rem;font-weight:500}
+a{color:var(--b)}img,iframe,video{max-width:100%}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--l);z-index:5}
+.bar{max-width:1100px;margin:auto;padding:6px 16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.logo{font-weight:800;font-style:italic;font-size:1.3rem;text-decoration:none;color:var(--n);margin:0 auto 0 0;padding:8px 0}
+nav{display:flex;gap:2px;overflow-x:auto;max-width:100%}
+nav a{padding:0 14px;min-height:44px;display:flex;align-items:center;border-radius:999px;text-decoration:none;color:var(--m);white-space:nowrap;transition:background .15s,color .15s}
+nav a:hover{background:var(--s);color:var(--n)}nav a.on{background:var(--n);color:#fff}
+main{max-width:1100px;margin:auto;padding:24px 16px 72px;min-height:70vh}
+section{margin-top:48px}
+.hero{display:grid;gap:24px;align-items:center;margin-top:8px}
+.hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px;border:3px solid var(--g)}
+.hero p{color:var(--m);max-width:48ch}
+@media(min-width:800px){.hero{grid-template-columns:1.1fr .9fr;gap:48px}}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn,button{font:inherit;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--n);background:#fff;color:var(--n);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:transform .1s,background .15s,color .15s}
+.btn:hover,button:hover{background:var(--s)}.btn:active,button:active{transform:scale(.97)}
+.btn.p,button.p,form>button:last-child{background:var(--n);color:#fff}.btn.p:hover,button.p:hover,form>button:last-child:hover{background:var(--b)}
+button:disabled{opacity:.5;cursor:wait}button.del{border-color:#b42318;color:#b42318}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.card{display:block;text-decoration:none;color:inherit;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--l);text-align:left;padding:0;min-height:0;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--b);transform:translateY(-2px);background:#fff}
+.card img,.ph{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--s)}
+.card div{padding:12px 14px}.card b{display:block;color:var(--n);font-weight:600}.card small,small{color:var(--m)}
+.mem img,.mem .ph{aspect-ratio:1}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.pills a{padding:6px 16px;border:1.5px solid var(--l);border-radius:999px;text-decoration:none;color:var(--n);min-height:40px;display:inline-flex;align-items:center}
+.pills a.on,.pills a:hover{background:var(--n);color:#fff;border-color:var(--n)}
+.row{display:flex;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--l)}.row>span{flex:1;min-width:0;overflow-wrap:anywhere}
+.st{padding:40px 16px;text-align:center;color:var(--m);background:var(--s);border-radius:14px}.st.err{color:#b42318;background:#fef3f2}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tabs button.on{background:var(--n);color:#fff}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.cal i,.cal button{min-height:52px}
+.cal button{padding:4px;flex-direction:column;border-radius:10px;border-color:var(--l);gap:2px}.cal button:disabled{opacity:1;cursor:default;color:var(--m)}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 1px}
+.ev{display:flex;gap:14px;width:100%;text-align:left;border-radius:14px;padding:12px;margin-bottom:10px;border-radius:14px;justify-content:flex-start}
+.ev .d{min-width:56px;text-align:center;font-family:Kanit;color:var(--n);border-right:3px solid var(--g);padding-right:12px}
+.ev .d b{font-size:1.6rem;display:block;line-height:1.1}
+form{display:grid;gap:12px;max-width:560px}label{display:grid;gap:4px;font-weight:600;font-size:.95rem}.ck{display:flex;align-items:center;gap:8px}
+input,textarea,select{font:inherit;padding:10px 12px;border:1.5px solid var(--l);border-radius:10px;min-height:44px;width:100%}textarea{min-height:96px}input[type=checkbox]{width:22px;min-height:22px}
+.hp{position:absolute;left:-9999px}.pv{max-height:90px;width:auto;border-radius:8px}
+.vid{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;background:#000}
+.cm p{background:var(--s);padding:10px 14px;border-radius:12px;margin:8px 0}
+dialog{border:0;border-radius:18px;max-width:640px;width:calc(100% - 24px);max-height:88vh;padding:24px;overflow:auto}dialog::backdrop{background:rgba(11,42,122,.5)}
+dialog .x{position:absolute;right:10px;top:10px;width:44px;padding:0;border:0;font-size:1.6rem}
+#toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,30px);background:var(--n);color:#fff;padding:12px 20px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:20}
+#toast.show{opacity:1;transform:translate(-50%,0)}#toast.err{background:#b42318}
+footer{background:var(--n);color:#fff;padding:32px 16px}footer .in{max-width:1100px;margin:auto;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}footer .sp{margin-left:auto}
+.gold{border-left:4px solid var(--g);padding-left:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="#/">FANGWIT BAND</a>
+<nav aria-label="เมนูหลัก"><a href="#/">หน้าแรก</a><a href="#/members">สมาชิก</a><a href="#/news">ข่าวสาร</a><a href="#/calendar">ปฏิทิน</a><a href="#/media">วิดีโอ</a><a href="#/recruit">รับสมัคร</a><a href="#/contact">ติดต่อ</a></nav></div></header>
+<main id="app"></main>
+<footer><div class="in" id="foot"></div></footer>
+<dialog id="dlg" aria-label="รายละเอียด"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+/* ===== ตั้งค่า: ใส่ค่าจาก Supabase > Project Settings > API (anon key เปิดเผยได้ ความปลอดภัยอยู่ที่ RLS) ===== */
+const SB_URL='https://jgtygrswafvmtheqqkfu.supabase.co', SB_KEY='sb_publishable_D55K6PoNTm-quAlaL_nomw_bk6G7-DF';
+
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>{try{const x=new URL(String(u).trim());return['http:','https:'].includes(x.protocol)?x.href:''}catch{return''}};
+const col=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#1d4fd8';
+const D=(d,o)=>d?new Date(d).toLocaleString('th-TH',o||{dateStyle:'medium',timeStyle:'short'}):'';
+const cid=localStorage.getItem('cid')||(()=>{const v=crypto.randomUUID();localStorage.setItem('cid',v);return v})();
+const db=SB_URL?supabase.createClient(SB_URL,SB_KEY):null;
+const q=async p=>{const{data,error}=await p;if(error)throw error;return data};
+const toast=(m,err)=>{const t=$('#toast');t.textContent=m;t.className='show'+(err?' err':'');clearTimeout(toast.t);toast.t=setTimeout(()=>t.className='',3200)};
+const view=h=>{$('#app').innerHTML=h;scrollTo(0,0)};
+const dlg=h=>{$('#dlg').innerHTML='<button class="x" onclick="$(\'#dlg\').close()" aria-label="ปิด">×</button>'+h;if(!$('#dlg').open)$('#dlg').showModal()};
+const empty=m=>`<p class="st">${m}</p>`;
+const card=(href,img,t,s,cls='')=>`<a class="card ${cls}" href="${href}">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:'<div class="ph"></div>'}<div><b>${esc(t)}</b><small>${esc(s||'')}</small></div></a>`;
+const embed=u=>{u=safe(u);const m=u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);return m?`<iframe class="vid" src="https://www.youtube-nocookie.com/embed/${m[1]}" title="วิดีโอ" allowfullscreen loading="lazy"></iframe>`:/\.(mp4|webm)(\?|$)/i.test(u)?`<video class="vid" src="${esc(u)}" controls preload="metadata"></video>`:`<a class="btn p" href="${esc(u)}" target="_blank" rel="noopener noreferrer">เปิดวิดีโอ</a>`};
+let S={},EV=[],at='members';
+
+/* ---------- Router ---------- */
+const R={home,members,member,news,post,calendar,media,video,recruit,contact,admin};
+async function route(){
+  if(!db)return view(`<p class="st err">ยังไม่ได้เชื่อมต่อฐานข้อมูล เปิดไฟล์ index.html แล้วใส่ SB_URL และ SB_KEY ตามคู่มือ README</p>`);
+  const[p,id]=(location.hash.slice(2)||'home').split('/');
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+(p=='home'?'':['member'].includes(p)?'members':p=='post'?'news':p=='video'?'media':p)));
+  view(empty('กำลังโหลด…'));
+  try{await(R[p]||home)(id)}catch(e){console.error(e);view(`<p class="st err">โหลดข้อมูลไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง <br><br><button onclick="route()">ลองอีกครั้ง</button></p>`)}
+}
+addEventListener('hashchange',route);
+
+/* ---------- Home ---------- */
+async function home(){
+  const now=new Date().toISOString();
+  const[n,e,v,c]=await Promise.all([
+    q(db.from('announcements').select('*').order('pinned',{ascending:false}).order('publish_at',{ascending:false}).limit(3)),
+    q(db.from('events').select('*').gte('starts_at',now).order('starts_at').limit(3)),
+    q(db.from('videos').select('*').eq('published',true).order('created_at',{ascending:false}).limit(1)),
+    q(db.from('instrument_categories').select('*').order('sort'))]);
+  EV=e;
+  view(`<div class="hero"><div><h1>${esc(S.hero_title||'FANGWIT BAND')}</h1><h2>${esc(S.hero_subtitle||'FANGWITTAYAYON SCHOOL MARCHING BAND')}</h2><p>${esc(S.about||'')}</p>
+  <div class="btns"><a class="btn p" href="#/members">ดูสมาชิก</a><a class="btn" href="#/calendar">ดูกิจกรรม</a><a class="btn" href="#/contact">ติดต่อวง</a></div></div>
+  <img src="${esc(S.hero_image||'assets/cover.png')}" alt="ภาพปกวงโยธวาทิต FANGWIT BAND"></div>
+  <section><h2>ข่าวสารและประกาศ</h2><div class="grid">${n.map(x=>card('#/post/'+x.id,x.cover_url,(x.pinned?'[ปักหมุด] ':'')+x.title,D(x.publish_at,{dateStyle:'medium'}))).join('')}</div>${n.length?'':empty('ยังไม่มีประกาศ')}</section>
+  <section><h2>กิจกรรมที่กำลังจะมาถึง</h2>${e.map(evRow).join('')||empty('ยังไม่มีกิจกรรมที่กำลังจะมาถึง')}</section>
+  <section><h2>วิดีโอแนะนำวง</h2>${v[0]?`${embed(v[0].video_url)}<h3 style="margin-top:12px">${esc(v[0].title)}</h3>`:empty('ยังไม่มีวิดีโอ')}</section>
+  <section><h2>เครื่องดนตรีในวง</h2><div class="pills">${c.map(x=>`<a href="#/members/${x.id}">${esc(x.name)}</a>`).join('')||empty('ยังไม่มีหมวดหมู่')}</div></section>`);
+  const pop=n.find(x=>x.show_popup);
+  if(pop&&!sessionStorage.getItem('pop'+pop.id)){sessionStorage.setItem('pop'+pop.id,1);dlg(`<h2>${esc(pop.title)}</h2>${pop.cover_url?`<img src="${esc(pop.cover_url)}" alt="" style="border-radius:12px">`:''}<p>${esc(pop.body).slice(0,280)}…</p><a class="btn p" href="#/post/${pop.id}" onclick="$('#dlg').close()">อ่านรายละเอียด</a>`)}
+}
+
+/* ---------- Members ---------- */
+async function members(cat){
+  const[c,m]=await Promise.all([q(db.from('instrument_categories').select('*').order('sort')),q(db.from('members').select('id,display_name,instrument,intro,photo_url,category_id').order('display_name'))]);
+  const l=cat?m.filter(x=>x.category_id==cat):m;
+  view(`<h1>สมาชิกวง</h1><div class="pills"><a href="#/members" class="${cat?'':'on'}">ทั้งหมด</a>${c.map(x=>`<a href="#/members/${x.id}" class="${cat==x.id?'on':''}">${esc(x.name)}</a>`).join('')}</div>
+  <div class="grid">${l.map(x=>card('#/member/'+x.id,x.photo_url,x.display_name,x.instrument||x.intro,'mem')).join('')}</div>${l.length?'':empty('ยังไม่มีสมาชิกในหมวดนี้')}`);
+}
+async function member(id){
+  const x=(await q(db.from('members').select('*').eq('id',id)))[0];
+  if(!x)return view(empty('ไม่พบสมาชิกคนนี้')+'<a href="#/members">กลับไปหน้าสมาชิก</a>');
+  const ln=(x.socials||[]).map(s=>safe(s.url)?`<a class="btn" href="${esc(safe(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`:'').join('');
+  view(`<a href="#/members">← สมาชิกทั้งหมด</a><div class="hero" style="margin-top:16px"><div><h1>${esc(x.display_name)}</h1>${[['ชื่อ-นามสกุล',x.full_name],['ชื่อเล่น',x.nickname],['เครื่องดนตรี',x.instrument],['ตำแหน่งในวง',x.position]].filter(r=>r[1]).map(r=>`<p style="margin:0"><small>${r[0]}</small><br><b>${esc(r[1])}</b></p>`).join('')}<div class="btns">${ln}</div></div>
+  ${x.photo_url?`<img src="${esc(x.photo_url)}" alt="รูปของ ${esc(x.display_name)}">`:'<div class="ph" style="aspect-ratio:1;border-radius:20px"></div>'}</div>
+  ${x.bio?`<section class="gold"><h2>ประวัติ</h2><p>${esc(x.bio)}</p></section>`:''}${x.experience?`<section class="gold"><h2>ประสบการณ์และผลงาน</h2><p>${esc(x.experience)}</p></section>`:''}`);
+}
+
+/* ---------- Announcements ---------- */
+async function news(){
+  const n=await q(db.from('announcements').select('*').order('pinned',{ascending:false}).order('publish_at',{ascending:false}));
+  view(`<h1>ข่าวสารและประกาศ</h1><div class="grid">${n.map(x=>card('#/post/'+x.id,x.cover_url,(x.pinned?'[ปักหมุด] ':'')+x.title,D(x.publish_at,{dateStyle:'medium'}))).join('')}</div>${n.length?'':empty('ยังไม่มีประกาศ')}`);
+}
+async function post(id){
+  const x=(await q(db.from('announcements').select('*').eq('id',id)))[0];
+  if(!x)return view(empty('ไม่พบประกาศนี้ หรือประกาศหมดอายุแล้ว')+'<a href="#/news">กลับไปหน้าข่าวสาร</a>');
+  const{count}=await db.from('announcement_likes').select('*',{count:'exact',head:true}).eq('announcement_id',id);
+  view(`<a href="#/news">← ข่าวสารทั้งหมด</a><article style="max-width:720px;margin-top:16px"><h1>${esc(x.title)}</h1><small>${D(x.publish_at)}</small>${x.cover_url?`<img src="${esc(x.cover_url)}" alt="" style="border-radius:14px;margin:16px 0;width:100%">`:''}<p style="white-space:pre-line">${esc(x.body)}</p>
+  <div class="btns"><button class="p" onclick="like('${id}')">ถูกใจ (${count||0})</button><button onclick="report('announcement','${id}')">รายงานประกาศนี้</button></div></article>${await comments('announcement',id)}`);
+}
+async function like(id){try{await q(db.from('announcement_likes').insert({announcement_id:id,client_id:cid}));toast('ขอบคุณที่กดถูกใจ')}catch(e){toast(e.code=='23505'?'คุณกดถูกใจประกาศนี้แล้ว':'ถูกใจไม่สำเร็จ ลองอีกครั้ง',1)}route()}
+async function report(t,id){const r=(prompt('บอกเหตุผลที่รายงาน (อย่างน้อย 3 ตัวอักษร)')||'').trim();if(r.length<3)return;try{await q(db.from('reports').insert({target_type:t,target_id:id,reason:r.slice(0,300)}));toast('ส่งรายงานให้แอดมินแล้ว')}catch{toast('ส่งรายงานไม่สำเร็จ',1)}}
+
+/* ---------- Comments ---------- */
+async function comments(t,id){
+  const c=await q(db.from('comments').select('*').eq('target_type',t).eq('target_id',id).eq('hidden',false).order('created_at'));
+  return`<section class="cm"><h3>ความคิดเห็น (${c.length})</h3>${c.map(x=>`<p><b>${esc(x.name)}</b> <small>${D(x.created_at)}</small><br>${esc(x.body)}</p>`).join('')||empty('ยังไม่มีความคิดเห็น เป็นคนแรกที่แสดงความคิดเห็น')}
+  <form onsubmit="return sendC(event,'${t}','${id}')"><input name="name" placeholder="ชื่อที่ใช้แสดง (ไม่จำเป็นต้องใช้ชื่อจริง)" maxlength="40" required aria-label="ชื่อที่ใช้แสดง"><input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><textarea name="body" maxlength="500" required placeholder="เขียนความคิดเห็น" aria-label="ความคิดเห็น"></textarea><button>ส่งความคิดเห็น</button></form></section>`;
+}
+async function sendC(ev,t,id){
+  ev.preventDefault();const f=new FormData(ev.target),b=ev.target.querySelector('button');
+  if(f.get('website'))return false;
+  if(Date.now()-(+localStorage.getItem('lc')||0)<30000)return toast('รอสักครู่ก่อนส่งความคิดเห็นถัดไป',1),false;
+  b.disabled=true;
+  try{await q(db.from('comments').insert({target_type:t,target_id:id,name:f.get('name').trim(),body:f.get('body').trim()}));localStorage.setItem('lc',Date.now());toast('ส่งความคิดเห็นแล้ว');t=='event'?evDlg(id):route()}
+  catch{toast('ส่งความคิดเห็นไม่สำเร็จ',1);b.disabled=false}
+  return false;
+}
+
+/* ---------- Calendar ---------- */
+let cal={d:new Date(),mode:'month'};
+const evRow=e=>{const d=new Date(e.starts_at);return`<button class="ev" onclick="evDlg('${e.id}')"><div class="d"><b>${d.getDate()}</b>${d.toLocaleString('th-TH',{month:'short'})}</div><div><b style="color:var(--n)">${esc(e.title)}</b><br><small><span class="dot" style="background:${col(e.color)}"></span>${esc(e.category||'')} ${esc(e.location||'')} · ${D(e.starts_at,{timeStyle:'short'})}</small></div></button>`};
+async function evDlg(id){
+  const e=EV.find(x=>x.id==id)||(await q(db.from('events').select('*').eq('id',id)))[0];if(!e)return;
+  dlg(`<h2>${esc(e.title)}</h2><p><span class="dot" style="background:${col(e.color)}"></span>${esc(e.category||'')}<br>${D(e.starts_at)}${e.ends_at?' – '+D(e.ends_at):''}<br>${esc(e.location||'')}</p>${e.image_url?`<img src="${esc(e.image_url)}" alt="" style="border-radius:12px">`:''}<p style="white-space:pre-line">${esc(e.description||'')}</p>${await comments('event',id)}`);
+}
+function dayDlg(y,m,d){const l=EV.filter(e=>{const x=new Date(e.starts_at);return x.getFullYear()==y&&x.getMonth()==m&&x.getDate()==d});dlg(`<h2>${new Date(y,m,d).toLocaleDateString('th-TH',{dateStyle:'long'})}</h2>${l.map(evRow).join('')}`)}
+async function calendar(){
+  EV=await q(db.from('events').select('*').order('starts_at'));
+  const y=cal.d.getFullYear(),m=cal.d.getMonth(),tabs=`<div class="tabs"><button class="${cal.mode=='month'?'on':''}" onclick="cal.mode='month';route()">รายเดือน</button><button class="${cal.mode=='list'?'on':''}" onclick="cal.mode='list';route()">รายการ</button></div>`;
+  if(cal.mode=='list'){const u=EV.filter(e=>new Date(e.starts_at)>=new Date(Date.now()-864e5));return view(`<h1>ปฏิทินกิจกรรม</h1>${tabs}${u.map(evRow).join('')||empty('ยังไม่มีกิจกรรมที่กำลังจะมาถึง')}`)}
+  let cells='';for(let i=0;i<new Date(y,m,1).getDay();i++)cells+='<i></i>';
+  for(let d=1;d<=new Date(y,m+1,0).getDate();d++){const es=EV.filter(e=>{const x=new Date(e.starts_at);return x.getFullYear()==y&&x.getMonth()==m&&x.getDate()==d});cells+=`<button ${es.length?'':'disabled'} onclick="dayDlg(${y},${m},${d})" aria-label="${d} ${es.length} กิจกรรม"><b>${d}</b><span>${es.slice(0,3).map(e=>`<span class="dot" style="background:${col(e.color)}"></span>`).join('')}</span></button>`}
+  view(`<h1>ปฏิทินกิจกรรม</h1>${tabs}<div class="btns" style="align-items:center;margin:0 0 12px"><button onclick="cal.d=new Date(${y},${m-1},1);route()" aria-label="เดือนก่อน">‹</button><b style="flex:1;text-align:center">${cal.d.toLocaleDateString('th-TH',{month:'long',year:'numeric'})}</b><button onclick="cal.d=new Date(${y},${m+1},1);route()" aria-label="เดือนถัดไป">›</button></div>
+  <div class="cal">${['อา','จ','อ','พ','พฤ','ศ','ส'].map(x=>`<small>${x}</small>`).join('')}${cells}</div>`);
+}
+
+/* ---------- Media ---------- */
+async function media(){
+  const v=await q(db.from('videos').select('*').eq('published',true).order('created_at',{ascending:false}));
+  view(`<h1>วิดีโอและคลิป</h1><div class="grid">${v.map(x=>card('#/video/'+x.id,x.thumb_url,x.title,x.category)).join('')}</div>${v.length?'':empty('ยังไม่มีวิดีโอ')}`);
+}
+async function video(id){
+  const x=(await q(db.from('videos').select('*').eq('id',id)))[0];
+  if(!x)return view(empty('ไม่พบวิดีโอนี้')+'<a href="#/media">กลับไปหน้าวิดีโอ</a>');
+  view(`<a href="#/media">← วิดีโอทั้งหมด</a><div style="max-width:800px;margin-top:16px">${embed(x.video_url)}<h1 style="margin-top:16px;font-size:1.8rem">${esc(x.title)}</h1><small>${esc(x.category||'')}</small><p style="white-space:pre-line">${esc(x.description||'')}</p>${await comments('video',id)}</div>`);
+}
+
+/* ---------- Recruitment ---------- */
+async function recruit(){
+  const r=(await q(db.from('recruitment').select('*').order('created_at',{ascending:false}).limit(1)))[0],t=new Date().toISOString().slice(0,10);
+  if(!r)return view(`<h1>รับสมัครสมาชิก</h1>${empty('ยังไม่มีประกาศรับสมัคร')}`);
+  const open=r.is_open&&(!r.start_date||r.start_date<=t)&&(!r.end_date||r.end_date>=t),ins=(r.instruments||'').split(',').map(s=>s.trim()).filter(Boolean);
+  view(`<h1>${esc(r.title)}</h1>${r.image_url?`<img src="${esc(r.image_url)}" alt="" style="border-radius:14px;max-width:560px;width:100%">`:''}<p><small>${r.start_date?'เปิดรับ '+D(r.start_date,{dateStyle:'medium'}):''} ${r.end_date?'– '+D(r.end_date,{dateStyle:'medium'}):''}</small></p><p style="white-space:pre-line">${esc(r.description||'')}</p>
+  ${r.requirements?`<section class="gold"><h2>คุณสมบัติ</h2><p style="white-space:pre-line">${esc(r.requirements)}</p></section>`:''}
+  ${open?`<section><h2>สมัครเข้าร่วมวง</h2><form onsubmit="return apply(event,'${r.id}')"><label>ชื่อ-นามสกุล<input name="full_name" required maxlength="100"></label><label>ชื่อเล่น<input name="nickname" maxlength="40"></label><label>ชั้นเรียน<input name="grade" required maxlength="20"></label><label>ห้อง<input name="room" maxlength="20"></label>
+  <label>เครื่องดนตรีที่สนใจ${ins.length?`<select name="instrument" required><option value="">เลือกเครื่องดนตรี</option>${ins.map(i=>`<option>${esc(i)}</option>`).join('')}</select>`:'<input name="instrument" required maxlength="60">'}</label>
+  <label>ประสบการณ์ทางดนตรี<textarea name="experience" maxlength="500"></textarea></label><label>ช่องทางติดต่อ (เบอร์โทร / Line / Instagram)<input name="contact" required maxlength="120"></label><label>ข้อความเพิ่มเติม<textarea name="message" maxlength="500"></textarea></label><input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button>ส่งใบสมัคร</button></form></section>`:'<p class="st">ขณะนี้ปิดรับสมัคร ติดตามประกาศรอบถัดไปได้ที่หน้าข่าวสาร</p>'}`);
+}
+async function apply(ev,rid){
+  ev.preventDefault();const f=new FormData(ev.target),b=ev.target.querySelector('button');if(f.get('website'))return false;
+  const o={recruitment_id:rid};for(const[k,v]of f)if(k!='website')o[k]=String(v).trim()||null;
+  b.disabled=true;
+  try{await q(db.from('applications').insert(o));ev.target.outerHTML='<p class="st">ส่งใบสมัครเรียบร้อยแล้ว ทางวงจะติดต่อกลับตามช่องทางที่ให้ไว้</p>'}catch{toast('ส่งใบสมัครไม่สำเร็จ ลองอีกครั้ง',1);b.disabled=false}
+  return false;
+}
+
+/* ---------- Contact & Footer ---------- */
+async function contact(){
+  const c=await q(db.from('contact_links').select('*').order('sort'));
+  view(`<h1>ติดต่อวง</h1><p class="gold"><b>FANGWITTAYAYON SCHOOL MARCHING BAND</b><br>โรงเรียนฝางวิทยายน</p><div class="btns">${c.filter(x=>safe(x.url)).map(x=>`<a class="btn p" href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a>`).join('')}</div>${c.length?'':empty('ยังไม่มีช่องทางติดต่อ')}`);
+}
+async function foot(){
+  let c=[];try{c=await q(db.from('contact_links').select('*').order('sort'))}catch{}
+  $('#foot').innerHTML=`<b>FANGWIT BAND</b><span>FANGWITTAYAYON SCHOOL MARCHING BAND</span>${c.filter(x=>safe(x.url)).slice(0,4).map(x=>`<a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a>`).join('')}<a class="sp" href="#/admin" aria-label="เข้าสู่ระบบแอดมิน" style="opacity:.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></a>`;
+}
+
+/* ---------- Admin ---------- */
+const ST='sel:รอตรวจสอบ,ตรวจแล้ว,ปิดเรื่อง';
+const T={
+  members:{t:'สมาชิก',l:r=>r.display_name+(r.visible?'':' (ซ่อน)'),f:[['display_name','ชื่อที่แสดง','text',1],['full_name','ชื่อ-นามสกุล'],['nickname','ชื่อเล่น'],['category_id','หมวดเครื่องดนตรี','ref:instrument_categories'],['instrument','เครื่องดนตรี'],['position','ตำแหน่งในวง'],['intro','แนะนำตัวสั้น ๆ'],['bio','ประวัติส่วนตัว','area'],['experience','ประสบการณ์/ผลงาน','area'],['photo_url','รูปโปรไฟล์','img'],['socials','ช่องทางติดต่อที่แสดงต่อสาธารณะ (บรรทัดละ 1 ช่อง: ชื่อ|ลิงก์)','socials'],['visible','แสดงต่อสาธารณะ','bool']]},
+  instrument_categories:{t:'หมวดเครื่องดนตรี',o:'sort',asc:1,l:r=>r.name,f:[['name','ชื่อหมวด','text',1],['sort','ลำดับ','num']]},
+  announcements:{t:'ประกาศ',o:'publish_at',l:r=>r.title+(r.published?'':' (ฉบับร่าง)'),f:[['title','หัวข้อ','text',1],['body','รายละเอียด','area',1],['cover_url','รูปภาพปก','img'],['publish_at','วันที่เผยแพร่','dt',1],['expires_at','วันหมดอายุ (ไม่บังคับ)','dt'],['published','เผยแพร่','bool'],['pinned','ปักหมุด','bool'],['show_popup','แสดง Popup หน้าแรก','bool']]},
+  events:{t:'กิจกรรม',o:'starts_at',l:r=>D(r.starts_at,{dateStyle:'short'})+' '+r.title,f:[['title','ชื่อกิจกรรม','text',1],['starts_at','เริ่ม','dt',1],['ends_at','สิ้นสุด','dt'],['location','สถานที่'],['category','หมวดหมู่','sel:การซ้อม,การแข่งขัน,การแสดง,กิจกรรมโรงเรียน,การเดินทาง,ประชุม,อื่น ๆ'],['color','สีป้าย','color'],['description','รายละเอียด','area'],['image_url','รูปภาพ','img']]},
+  videos:{t:'วิดีโอ',l:r=>r.title+(r.published?'':' (ฉบับร่าง)'),f:[['title','ชื่อคลิป','text',1],['video_url','ลิงก์ YouTube หรือไฟล์วิดีโอ','url',1],['thumb_url','ภาพหน้าปก','img'],['category','หมวดหมู่'],['description','คำอธิบาย','area'],['published','เผยแพร่','bool']]},
+  recruitment:{t:'รับสมัคร',l:r=>r.title+(r.is_open?' (เปิด)':' (ปิด)'),f:[['title','ชื่อรอบรับสมัคร','text',1],['is_open','เปิดรับสมัคร','bool'],['start_date','วันเริ่มต้น','date'],['end_date','วันสิ้นสุด','date'],['description','รายละเอียด','area'],['requirements','คุณสมบัติ','area'],['instruments','เครื่องดนตรีที่เปิดรับ (คั่นด้วยเครื่องหมายจุลภาค)'],['image_url','รูปภาพ','img']]},
+  applications:{t:'ผู้สมัคร',noadd:1,l:r=>`${r.full_name} · ${r.instrument||''} · ${r.status}`,f:[['full_name','ชื่อ-นามสกุล'],['nickname','ชื่อเล่น'],['grade','ชั้น'],['room','ห้อง'],['instrument','เครื่องดนตรี'],['experience','ประสบการณ์','area'],['contact','ช่องทางติดต่อ'],['message','ข้อความ','area'],['status','สถานะ','sel:รอตรวจสอบ,ติดต่อแล้ว,ผ่านคัดเลือก,ไม่ผ่าน']]},
+  comments:{t:'ความคิดเห็น',noadd:1,l:r=>`${r.hidden?'(ซ่อน) ':''}${r.name}: ${r.body}`,f:[['name','ชื่อ'],['body','ข้อความ','area'],['hidden','ซ่อนความคิดเห็น','bool']]},
+  reports:{t:'รายงาน',noadd:1,l:r=>`[${r.status}] ${r.target_type}: ${r.reason}`,f:[['target_type','ประเภท'],['target_id','รหัสเนื้อหา'],['reason','เหตุผล','area'],['status','สถานะ',ST]]},
+  contact_links:{t:'ช่องทางติดต่อ',o:'sort',asc:1,l:r=>r.label+' → '+r.url,f:[['label','ชื่อช่องทาง','text',1],['url','URL','url',1],['sort','ลำดับ','num']]},
+};
+const SITE=[['hero_title','ชื่อบนหน้าแรก'],['hero_subtitle','ข้อความใต้ชื่อ'],['hero_image','ภาพปกหน้าแรก','img'],['about','ข้อความแนะนำวง','area']];
+async function admin(){
+  const{data:{session}}=await db.auth.getSession();
+  if(!session)return view(`<h1>เข้าสู่ระบบแอดมิน</h1><form onsubmit="return login(event)"><label>อีเมล<input name="email" type="email" required autocomplete="username"></label><label>รหัสผ่าน<input name="password" type="password" required autocomplete="current-password"></label><button>เข้าสู่ระบบ</button></form>`);
+  if(!await q(db.rpc('is_admin')))return view(`<p class="st err">บัญชีนี้ไม่มีสิทธิ์แอดมิน</p><button onclick="out()">ออกจากระบบ</button>`);
+  adm(at);
+}
+async function login(ev){ev.preventDefault();const f=new FormData(ev.target),b=ev.target.querySelector('button');b.disabled=true;const{error}=await db.auth.signInWithPassword({email:f.get('email'),password:f.get('password')});b.disabled=false;if(error)return toast('อีเมลหรือรหัสผ่านไม่ถูกต้อง',1),false;route();return false}
+async function out(){await db.auth.signOut();location.hash='#/';route()}
+const panel=()=>`<h1>จัดการเว็บไซต์</h1><div class="tabs">${Object.entries(T).map(([k,c])=>`<button class="${at==k?'on':''}" onclick="adm('${k}')">${c.t}</button>`).join('')}<button class="${at=='site'?'on':''}" onclick="adm('site')">หน้าแรก</button><button onclick="out()">ออกจากระบบ</button></div>`;
+let ROWS=[];
+async function adm(k){
+  at=k;view(empty('กำลังโหลด…'));
+  try{
+    if(k=='site'){await settings();return view(panel()+`<form onsubmit="return saveSite(event)">${SITE.map(f=>fld(f,S[f[0]])).join('')}<button>บันทึก</button></form>`)}
+    const c=T[k];ROWS=await q(db.from(k).select('*').order(c.o||'created_at',{ascending:!!c.asc}).limit(500));
+    view(panel()+`<div class="row"><input placeholder="ค้นหา" aria-label="ค้นหา" oninput="document.querySelectorAll('.row[data-i]').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase()))">${c.noadd?'':`<button class="p" onclick="edit('${k}')">เพิ่ม</button>`}</div>${ROWS.map(r=>`<div class="row" data-i><span>${esc(c.l(r))}</span><button onclick="edit('${k}','${r.id}')">แก้ไข</button><button class="del" onclick="del('${k}','${r.id}')">ลบ</button></div>`).join('')||empty('ยังไม่มีข้อมูล')}`);
+  }catch(e){console.error(e);view(panel()+'<p class="st err">โหลดไม่สำเร็จ</p>')}
+}
+const loc=v=>v?new Date(new Date(v)-new Date(v).getTimezoneOffset()*6e4).toISOString().slice(0,16):'';
+let REF={};
+function fld([k,l,t='text',req],v){
+  const n=`name="${k}"${req?' required':''}`;
+  if(t=='area')return`<label>${l}<textarea ${n}>${esc(v)}</textarea></label>`;
+  if(t=='bool')return`<label class="ck"><input type="checkbox" name="${k}" ${v?'checked':''}> ${l}</label>`;
+  if(t=='img')return`<label>${l}<input type="hidden" name="${k}" value="${esc(v)}"><input type="file" accept="image/jpeg,image/png,image/webp" onchange="up(this)"><img class="pv" src="${esc(v)}" alt="" ${v?'':'hidden'}></label>`;
+  if(t=='dt')return`<label>${l}<input type="datetime-local" ${n} value="${loc(v||(req?Date.now():''))}"></label>`;
+  if(t=='date')return`<label>${l}<input type="date" ${n} value="${esc(v)}"></label>`;
+  if(t=='num')return`<label>${l}<input type="number" ${n} value="${esc(v)}"></label>`;
+  if(t=='color')return`<label>${l}<input type="color" name="${k}" value="${col(v)}"></label>`;
+  if(t=='url')return`<label>${l}<input type="url" ${n} value="${esc(v)}" placeholder="https://"></label>`;
+  if(t=='socials')return`<label>${l}<textarea name="${k}" placeholder="Instagram|https://instagram.com/...">${esc((v||[]).map(s=>s.label+'|'+s.url).join('\n'))}</textarea></label>`;
+  if(t.startsWith('sel:'))return`<label>${l}<select name="${k}">${k=='category'?'<option value=""></option>':''}${t.slice(4).split(',').map(o=>`<option ${o==v?'selected':''}>${o}</option>`).join('')}</select></label>`;
+  if(t.startsWith('ref:'))return`<label>${l}<select name="${k}"><option value="">ไม่ระบุ</option>${(REF[t.slice(4)]||[]).map(o=>`<option value="${o.id}" ${o.id==v?'selected':''}>${esc(o.name)}</option>`).join('')}</select></label>`;
+  return`<label>${l}<input ${n} value="${esc(v)}"></label>`;
+}
+async function edit(k,id){
+  const c=T[k],r=ROWS.find(x=>x.id==id)||{};
+  for(const f of c.f)if(f[2]?.startsWith('ref:')){const t=f[2].slice(4);REF[t]=await q(db.from(t).select('id,name').order('sort'))}
+  dlg(`<h2>${id?'แก้ไข':'เพิ่ม'}${c.t}</h2><form onsubmit="return save(event,'${k}','${id||''}')">${c.f.map(f=>fld(f,r[f[0]])).join('')}<button>บันทึก</button></form>`);
+}
+async function save(ev,k,id){
+  ev.preventDefault();const f=new FormData(ev.target),b=ev.target.querySelector('button'),o={};
+  for(const[key,,t]of T[k].f){let v=f.get(key);
+    if(t=='bool')v=f.has(key);
+    else if(t=='num')v=v===''?null:+v;
+    else if(t=='dt')v=v?new Date(v).toISOString():null;
+    else if(t=='url'){if(v&&!safe(v))return toast('ลิงก์ไม่ถูกต้อง ต้องขึ้นต้นด้วย http:// หรือ https://',1),false;v=v?safe(v):null}
+    else if(t=='socials'){const a=[];for(const line of(v||'').split('\n').filter(x=>x.trim())){const[l,...u]=line.split('|'),s=safe(u.join('|'));if(!l.trim()||!s)return toast('ช่องทางติดต่อไม่ถูกต้อง: '+line,1),false;a.push({label:l.trim(),url:s})}v=a}
+    else v=v||null;
+    if(!(v===null&&!id))o[key]=v}
+  b.disabled=true;
+  try{await q(id?db.from(k).update(o).eq('id',id):db.from(k).insert(o));$('#dlg').close();toast('บันทึกแล้ว');adm(k)}catch(e){console.error(e);toast('บันทึกไม่สำเร็จ: '+(e.message||''),1);b.disabled=false}
+  return false;
+}
+async function del(k,id){if(!confirm('ลบรายการนี้ถาวร? ไม่สามารถกู้คืนได้'))return;try{await q(db.from(k).delete().eq('id',id));toast('ลบแล้ว');adm(k)}catch{toast('ลบไม่สำเร็จ',1)}}
+async function saveSite(ev){ev.preventDefault();const f=new FormData(ev.target);try{await q(db.from('site_settings').upsert(SITE.map(([k])=>({key:k,value:f.get(k)||''})),{onConflict:'key'}));toast('บันทึกแล้ว')}catch{toast('บันทึกไม่สำเร็จ',1)}return false}
+async function up(inp){
+  const file=inp.files[0];if(!file)return;
+  if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>2e6){inp.value='';return toast('ใช้ไฟล์ JPG/PNG/WebP ขนาดไม่เกิน 2 MB',1)}
+  const p=crypto.randomUUID()+'.'+file.type.split('/')[1];toast('กำลังอัปโหลด…');
+  const{error}=await db.storage.from('media').upload(p,file,{contentType:file.type});
+  if(error)return toast('อัปโหลดไม่สำเร็จ',1);
+  const u=db.storage.from('media').getPublicUrl(p).data.publicUrl,l=inp.parentElement;
+  l.querySelector('[type=hidden]').value=u;const i=l.querySelector('img');i.src=u;i.hidden=false;toast('อัปโหลดแล้ว กด "บันทึก" เพื่อใช้รูปนี้');
+}
+async function settings(){S=Object.fromEntries((await q(db.from('site_settings').select('*'))).map(x=>[x.key,x.value]))}
+
+(async()=>{if(db){try{await settings()}catch{}foot()}route()})();
+</script>
+</body>
+</html>
