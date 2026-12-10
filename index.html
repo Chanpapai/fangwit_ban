@@ -172,7 +172,68 @@ legend{font-weight:600;padding:0 0 8px}
 [data-theme=dark] footer{background:#07102a}[data-theme=dark] .st.err{background:#3a1512;color:#ffb4a8}
 [data-theme=dark] .igf{background:#fff}
 
-
+/* ===== v3: โลโก้ลอย, ปุ่ม, แบนเนอร์, คลิปแนวตั้ง, สี ===== */
+/* โลโก้ลอยทับ header */
+header{z-index:8}
+.brand img{height:78px;max-width:150px;border-radius:0;margin-bottom:-34px;position:relative;z-index:2;filter:drop-shadow(0 10px 8px rgba(0,0,0,.45));animation:float 3.6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-7px) rotate(1.5deg)}}
+@media(max-width:520px){.brand img{height:62px;max-width:96px;margin-bottom:-26px}.brand span{font-size:.95rem}}
+main{padding-top:36px}
+/* แบนเนอร์ */
+.car{max-width:820px;margin-left:auto;margin-right:auto;touch-action:pan-y}
+.trk img{aspect-ratio:16/8;-webkit-user-drag:none;user-select:none}
+.cp,.cn{opacity:0;transition:opacity .2s}
+.car:hover .cp,.car:hover .cn,.cp:focus-visible,.cn:focus-visible{opacity:1}
+@media(hover:none){.cp,.cn{display:none}}
+/* ปุ่ม: ค่าสีเปลี่ยนได้จากหน้าแอดมิน */
+:root{--pbg:#1d5fe0;--ptx:#fff;--obg:#fff;--otx:#0b2a7a;--obd:#3b82f6;--cbg:#1d5fe0;--ctx:#fff}
+[data-theme=dark]{--obg:#111c36;--otx:#cfe0ff}
+html:root .btn.glow,html:root button.glow,html:root .btn.p,html:root button.p,html:root form>button:last-child,html:root .tabs button.on,html:root .pills a.on{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0)) var(--pbg);color:var(--ptx);border-color:var(--pbg)}
+html .btn:not(.glow):not(.p):not(.cta),html .tabs button:not(.on),html .pills a:not(.on),html .row button:not(.p):not(.del){background:var(--obg);color:var(--otx);border:2px solid var(--obd)}
+html:root .bar>.btn.glow{border:1px solid #a9d1ff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 18px rgba(40,120,255,.4)}
+html .intro .btns{align-items:center}
+html .intro .btn.sec{min-height:38px;padding:0 15px;font-size:.88rem;box-shadow:none}
+html .intro .btn.cta{order:-1;min-height:60px;padding:0 30px 0 10px;gap:12px;font:600 1.2rem Kanit,'Noto Sans Thai',sans-serif;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0)) var(--cbg);color:var(--ctx);border:3px solid #fff;box-shadow:0 0 0 3px var(--cbg),0 14px 28px -6px rgba(29,95,224,.65);animation:pulse 2.2s ease-in-out infinite}
+.cta img{height:44px;width:44px;object-fit:contain;border-radius:50%;background:#fff;padding:3px}
+@keyframes pulse{0%,100%{scale:1}50%{scale:1.05}}
+@media(max-width:600px){.intro .btns{width:100%;justify-content:center}.intro .btn.cta{width:100%;justify-content:center}}
+/* การ์ดคลิปแนวตั้ง */
+.rg{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.rg.row3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}.rg.row3>*{flex:0 0 170px;scroll-snap-align:start}
+.rc{position:relative;display:block;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#1d4fd8,#0b1840);color:#fff;text-decoration:none;box-shadow:0 10px 24px -12px rgba(11,42,122,.5);transition:transform .2s}
+.rc:hover{transform:translateY(-4px)}
+.rc img,.rc video{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.rc::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;font-size:2rem;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.rc b{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:28px 10px 10px;font-weight:600;font-size:.9rem;line-height:1.4;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.rc b span{color:inherit}
+/* หน้าดูคลิปแบบปัด */
+#reels{position:fixed;inset:0;z-index:15;background:#000;color:#fff;display:flex;justify-content:center}
+body.rl{overflow:hidden}body.rl #fab{display:none}
+.stage{position:relative;width:min(100%,56.25dvh);min-width:min(100%,340px);height:100dvh;overflow:hidden;background:#05070f}
+.sl{position:absolute;inset:0;overflow:hidden}.sl.an{transition:transform .32s cubic-bezier(.25,.8,.35,1)}
+.med{position:absolute;inset:0;display:grid;place-items:center}
+.med video{width:100%;height:100%;object-fit:contain}
+.med iframe{width:100%;height:100%;border:0}
+.med .igw{width:100%;height:min(100%,640px);background:#fff;margin-bottom:40px}
+.med .poster{width:100%;height:100%;object-fit:cover;opacity:.6}
+.sw{position:absolute;inset:0;touch-action:none;cursor:pointer;z-index:1}
+.sl.ig .sw{display:none}
+.edge{position:absolute;top:0;bottom:0;width:14%;touch-action:none;z-index:1}.edge.l{left:0}.edge.r{right:0}
+.inf{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:48px 70px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));touch-action:none}
+.inf b{display:block;font-size:1.05rem}.inf p{margin:4px 0 0;font-size:.88rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}.inf p.all{display:block;max-height:30dvh;overflow:auto;touch-action:pan-y}
+.rail{position:absolute;z-index:3;right:8px;bottom:22px;display:flex;flex-direction:column;align-items:center;gap:10px}
+html #reels .rail button,html #reels .rail a,html #reels .top button{width:46px;height:46px;min-height:0;padding:0;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center;font-size:1.25rem;text-decoration:none;box-shadow:none}
+.rail img{width:48px;height:48px;border-radius:50%;background:#fff;object-fit:contain;padding:3px;border:2px solid #fff}
+.rail svg,.top svg{width:23px;height:23px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.top{position:absolute;z-index:3;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;align-items:center;font-family:Kanit,sans-serif}
+.hint{position:absolute;z-index:2;left:50%;top:70px;transform:translateX(-50%);white-space:nowrap;font-size:.85rem;background:rgba(0,0,0,.6);padding:5px 14px;border-radius:99px;pointer-events:none;animation:fade 3.5s forwards}
+@keyframes fade{0%,70%{opacity:1}100%{opacity:0}}
+/* เครื่องมือใส่สีในหน้าแอดมิน */
+.cbar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-weight:400}
+.cbar input[type=color],.cset input[type=color]{width:48px;padding:3px;flex:none}
+.cprev{background:var(--s);border-radius:10px;padding:8px 12px;white-space:pre-wrap;font-weight:400;overflow-wrap:anywhere}
+.cset{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.cset>span{flex:1;min-width:170px;font-weight:600}
+@media(prefers-reduced-motion:reduce){.brand img,.intro .btn.cta{animation:none!important}.sl.an{transition:none}}
 </style>
 </head>
 <body>
@@ -192,6 +253,9 @@ const SB_URL='https://jgtygrswafvmtheqqkfu.supabase.co', SB_KEY='sb_publishable_
 const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(String(u).trim());return['http:','https:'].includes(x.protocol)?x.href:''}catch{return''}};
+const CR=/\[(#[0-9a-f]{6})\]([\s\S]*?)\[\/\]/gi;
+const rich=s=>esc(s).replace(CR,'<span style="color:$1">$2</span>');
+const plain=s=>String(s??'').replace(CR,'$2');
 const col=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#1d4fd8';
 const D=(d,o)=>d?new Date(d).toLocaleString('th-TH',o||{dateStyle:'medium',timeStyle:'short'}):'';
 const cid=localStorage.getItem('cid')||(()=>{const v=crypto.randomUUID();localStorage.setItem('cid',v);return v})();
@@ -201,7 +265,7 @@ const toast=(m,err)=>{const t=$('#toast');t.textContent=m;t.className='show'+(er
 const view=h=>{$('#app').innerHTML=h;scrollTo(0,0)};
 const dlg=h=>{$('#dlg').innerHTML='<button class="x" onclick="$(\'#dlg\').close()" aria-label="ปิด">×</button>'+h;if(!$('#dlg').open)$('#dlg').showModal()};
 const empty=m=>`<p class="st">${m}</p>`;
-const card=(href,img,t,s,cls='')=>`<a class="card ${cls}" href="${href}">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:'<div class="ph"></div>'}<div><b>${esc(t)}</b><small>${esc(s||'')}</small></div></a>`;
+const card=(href,img,t,s,cls='')=>`<a class="card ${cls}" href="${href}">${img?`<img src="${esc(img)}" alt="" loading="lazy">`:'<div class="ph"></div>'}<div><b>${rich(t)}</b><small>${rich(s||'')}</small></div></a>`;
 const igm=u=>String(u).match(/instagram\.com\/(?:[\w.]+\/)?(reels?|p|tv)\/([\w-]+)/i);
 const embed=u=>{u=safe(u);const ig=igm(u);
   if(ig){const o=`https://www.instagram.com/${ig[1].toLowerCase()=='p'?'p':'reel'}/${ig[2]}/`;return`<div class="ig"><iframe class="igf" src="${o}embed/" title="Instagram Reels" loading="lazy" allowfullscreen scrolling="no"></iframe></div><p class="igs">ถ้าคลิปไม่แสดง (เจ้าของบัญชีอาจปิดการฝัง) ให้ดูที่ต้นฉบับ<br><a class="btn glow" style="margin-top:8px" href="${o}" target="_blank" rel="noopener noreferrer">เปิดใน Instagram</a></p>`}
@@ -215,7 +279,7 @@ async function route(){
   const[p,id]=(location.hash.slice(2)||'home').split('/');
   document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#/'+(p=='home'?'':['member'].includes(p)?'members':p=='post'?'news':p=='video'?'media':p)));
   $('#nv').classList.remove('open');$('#mb').setAttribute('aria-expanded','false');
-  clearInterval(CT);view(empty('กำลังโหลด…'));
+  clearInterval(CT);closeReels();view(empty('กำลังโหลด…'));
   try{await(R[p]||home)(id)}catch(e){console.error(e);view(`<p class="st err">โหลดข้อมูลไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วลองอีกครั้ง <br><br><button onclick="route()">ลองอีกครั้ง</button></p>`)}
 }
 addEventListener('hashchange',route);
@@ -224,12 +288,18 @@ addEventListener('hashchange',route);
 const IP={"home": "<path d=\"M4 11l8-7 8 7v9H4z\"/>", "members": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><path d=\"M3 20c0-3 3-5 6-5s6 2 6 5\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/>", "news": "<path d=\"M4 5h13v14H6a2 2 0 01-2-2z\"/><path d=\"M8 9h6M8 13h6\"/>", "calendar": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"2\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>", "media": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"14\" rx=\"3\"/><path d=\"M10 9l5 3-5 3z\"/>", "recruit": "<path d=\"M9 18V6l10-2v12\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/><circle cx=\"17\" cy=\"16\" r=\"2\"/>", "contact": "<path d=\"M4 6h16v12H4z\"/><path d=\"M4 7l8 6 8-6\"/>", "star": "<path d=\"M12 4l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z\"/>", "moon": "<path d=\"M20 14A8 8 0 1110 4a7 7 0 0010 10z\"/>", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19\"/>"};
 const ico=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${IP[n]}</svg>`;
 function toggleTheme(){const d=document.documentElement,t=d.dataset.theme=='dark'?'light':'dark';d.dataset.theme=t;localStorage.setItem('th',t)}
-const setLogo=()=>{const u=safe(S.logo_url||S.hero_image),i=$('#lg');if(u){i.src=u;i.hidden=false}};
+const logoUrl=()=>safe(S.logo_url||S.hero_image);
+const setLogo=()=>{const u=logoUrl(),i=$('#lg');if(u){i.src=u;i.hidden=false}};
 let CT,CI=0;
 const car=b=>b.length?`<div class="car" id="car" aria-roledescription="carousel"><div class="trk">${b.map(x=>{const u=safe(x.link_url),i=`<img src="${esc(x.image_url)}" alt="${esc(x.title||'แบนเนอร์')}" loading="lazy">`;return u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${i}</a>`:`<div>${i}</div>`}).join('')}</div>${b.length>1?`<button class="cp" aria-label="ก่อนหน้า">‹</button><button class="cn" aria-label="ถัดไป">›</button><div class="dt">${b.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>`:'';
 function initCar(){clearInterval(CT);const c=$('#car');if(!c)return;const t=c.querySelector('.trk'),n=t.children.length;if(n<2)return;CI=0;
   const go=i=>{CI=(i+n)%n;t.style.transform=`translateX(-${CI*100}%)`;c.querySelectorAll('.dt i').forEach((d,k)=>d.classList.toggle('on',k==CI))},st=()=>{clearInterval(CT);CT=setInterval(()=>go(CI+1),5000)};
-  st();c.onmouseenter=()=>clearInterval(CT);c.onmouseleave=st;c.querySelector('.cp').onclick=()=>{go(CI-1);st()};c.querySelector('.cn').onclick=()=>{go(CI+1);st()}}
+  st();c.onmouseenter=()=>clearInterval(CT);c.onmouseleave=st;
+  let x0=null,moved=false;
+  c.onpointerdown=e=>{if(e.target.closest('button'))return;x0=e.clientX;moved=false;clearInterval(CT)};
+  c.onpointerup=e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;if(Math.abs(d)>40){moved=true;go(CI+(d<0?1:-1))}st()};
+  c.onpointercancel=()=>{x0=null;st()};c.ondragstart=e=>e.preventDefault();
+  c.addEventListener('click',e=>{if(moved){e.preventDefault();moved=false}},true);c.querySelector('.cp').onclick=()=>{go(CI-1);st()};c.querySelector('.cn').onclick=()=>{go(CI+1);st()}}
 const DEF=[{key:'full_name',label:'ชื่อ-นามสกุล',type:'text',req:1},{key:'nickname',label:'ชื่อเล่น',type:'text'},{key:'grade',label:'ชั้นเรียน',type:'text',req:1},{key:'room',label:'ห้อง',type:'text'},{key:'instrument',label:'เครื่องดนตรีที่สนใจ',type:'category',req:1},{key:'experience',label:'ประสบการณ์ทางดนตรี',type:'textarea'},{key:'contact',label:'ช่องทางติดต่อกลับ (เบอร์โทร / Line / Instagram)',type:'text',req:1},{key:'message',label:'ข้อความเพิ่มเติม',type:'textarea'}];
 const LEG=['full_name','nickname','grade','room','instrument','experience','contact','message'];let RF=DEF;
 const QM=`<div class="qm"><a class="tile" href="#/members"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/></svg></i><b>สมาชิกวง</b><small>รู้จักทุกคนในวง</small></a><a class="tile" href="#/news"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 01-2-2z"/><path d="M8 9h6M8 13h6"/></svg></i><b>ข่าวสาร</b><small>ประกาศล่าสุด</small></a><a class="tile" href="#/calendar"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></i><b>ปฏิทิน</b><small>กิจกรรมและการแสดง</small></a><a class="tile" href="#/media"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></i><b>วิดีโอ</b><small>คลิปและ Reels</small></a><a class="tile" href="#/recruit"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="16" r="2"/></svg></i><b>รับสมัคร</b><small>ร่วมเป็นสมาชิกวง</small></a><a class="tile" href="#/contact"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></i><b>ติดต่อวง</b><small>ช่องทางติดต่อ</small></a></div>`;
@@ -238,19 +308,19 @@ async function home(){
   const[n,e,v,c,bn]=await Promise.all([
     q(db.from('announcements').select('*').order('pinned',{ascending:false}).order('publish_at',{ascending:false}).limit(3)),
     q(db.from('events').select('*').gte('starts_at',now).order('starts_at').limit(3)),
-    q(db.from('videos').select('*').eq('published',true).order('created_at',{ascending:false}).limit(1)),
+    q(db.from('videos').select('*').eq('published',true).order('created_at',{ascending:false}).limit(10)),
     q(db.from('instrument_categories').select('*').order('sort')),q(db.from('banners').select('*').eq('active',true).order('sort')).catch(()=>[])]);
   EV=e;
-  view(`${car(bn)}<div class="intro"><div><h1>${esc(S.hero_title||'FANGWIT BAND')}</h1><h2>${esc(S.hero_subtitle||'FANGWITTAYAYON SCHOOL MARCHING BAND')}</h2>${S.about?`<p>${esc(S.about)}</p>`:''}</div>
-  <div class="btns"><a class="btn glow" href="#/members">${ico('members')}ดูสมาชิก</a><a class="btn glow" href="#/calendar">${ico('calendar')}ดูกิจกรรม</a><a class="btn glow" href="#/recruit">${ico('recruit')}สมัครเข้าวง</a></div></div>
+  view(`${car(bn)}<div class="intro"><div><h1>${rich(S.hero_title||'FANGWIT BAND')}</h1><h2>${rich(S.hero_subtitle||'FANGWITTAYAYON SCHOOL MARCHING BAND')}</h2>${S.about?`<p>${rich(S.about)}</p>`:''}</div>
+  <div class="btns"><a class="btn sec" href="#/members">${ico('members')}ดูสมาชิก</a><a class="btn sec" href="#/calendar">${ico('calendar')}ดูกิจกรรม</a><a class="btn cta" href="#/recruit">${logoUrl()?`<img src="${esc(logoUrl())}" alt="">`:ico('recruit')}สมัครเข้าวง</a></div></div>
   ${QM}
   <section><h2>${ico('news')}ข่าวสารและประกาศ</h2><div class="grid">${n.map(x=>card('#/post/'+x.id,x.cover_url,(x.pinned?'[ปักหมุด] ':'')+x.title,D(x.publish_at,{dateStyle:'medium'}))).join('')}</div>${n.length?'':empty('ยังไม่มีประกาศ')}</section>
   <section><h2>${ico('calendar')}กิจกรรมที่กำลังจะมาถึง</h2>${e.map(evRow).join('')||empty('ยังไม่มีกิจกรรมที่กำลังจะมาถึง')}</section>
-  <section><h2>${ico('media')}วิดีโอแนะนำวง</h2>${v[0]?`${embed(v[0].video_url)}<h3 style="margin-top:12px">${esc(v[0].title)}</h3>`:empty('ยังไม่มีวิดีโอ')}</section>
+  <section><h2>${ico('media')}วิดีโอแนะนำวง</h2>${v.length?`<div class="rg row3">${v.map(reelCard).join('')}</div>`:empty('ยังไม่มีวิดีโอ')}</section>
   <section><h2>${ico('recruit')}เครื่องดนตรีในวง</h2><div class="pills">${c.map(x=>`<a href="#/members/${x.id}">${esc(x.name)}</a>`).join('')||empty('ยังไม่มีหมวดหมู่')}</div></section>`);
   initCar();
   const pop=n.find(x=>x.show_popup);
-  if(pop&&!sessionStorage.getItem('pop'+pop.id)){sessionStorage.setItem('pop'+pop.id,1);dlg(`<h2>${esc(pop.title)}</h2>${pop.cover_url?`<img src="${esc(pop.cover_url)}" alt="" class="pimg">`:''}<p>${esc(pop.body).slice(0,140)}…</p><a class="btn p" href="#/post/${pop.id}" onclick="$('#dlg').close()">อ่านรายละเอียด</a>`)}
+  if(pop&&!sessionStorage.getItem('pop'+pop.id)){sessionStorage.setItem('pop'+pop.id,1);dlg(`<h2>${rich(pop.title)}</h2>${pop.cover_url?`<img src="${esc(pop.cover_url)}" alt="" class="pimg">`:''}<p>${esc(plain(pop.body).slice(0,140))}…</p><a class="btn p" href="#/post/${pop.id}" onclick="$('#dlg').close()">อ่านรายละเอียด</a>`)}
 }
 
 /* ---------- Members ---------- */
@@ -266,7 +336,7 @@ async function member(id){
   const ln=(x.socials||[]).map(s=>safe(s.url)?`<a class="btn" href="${esc(safe(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`:'').join('');
   view(`<a href="#/members">← สมาชิกทั้งหมด</a><div class="hero" style="margin-top:16px"><div><h1>${esc(x.display_name)}</h1>${[['ชื่อ-นามสกุล',x.full_name],['ชื่อเล่น',x.nickname],['เครื่องดนตรี',x.instrument],['ตำแหน่งในวง',x.position]].filter(r=>r[1]).map(r=>`<p style="margin:0"><small>${r[0]}</small><br><b>${esc(r[1])}</b></p>`).join('')}<div class="btns">${ln}</div></div>
   ${x.photo_url?`<img src="${esc(x.photo_url)}" alt="รูปของ ${esc(x.display_name)}">`:'<div class="ph" style="aspect-ratio:1;border-radius:20px"></div>'}</div>
-  ${x.bio?`<section class="gold"><h2>ประวัติ</h2><p>${esc(x.bio)}</p></section>`:''}${x.experience?`<section class="gold"><h2>ประสบการณ์และผลงาน</h2><p>${esc(x.experience)}</p></section>`:''}`);
+  ${x.bio?`<section class="gold"><h2>ประวัติ</h2><p>${rich(x.bio)}</p></section>`:''}${x.experience?`<section class="gold"><h2>ประสบการณ์และผลงาน</h2><p>${rich(x.experience)}</p></section>`:''}`);
 }
 
 /* ---------- Announcements ---------- */
@@ -278,7 +348,7 @@ async function post(id){
   const x=(await q(db.from('announcements').select('*').eq('id',id)))[0];
   if(!x)return view(empty('ไม่พบประกาศนี้ หรือประกาศหมดอายุแล้ว')+'<a href="#/news">กลับไปหน้าข่าวสาร</a>');
   const{count}=await db.from('announcement_likes').select('*',{count:'exact',head:true}).eq('announcement_id',id);
-  view(`<a href="#/news">← ข่าวสารทั้งหมด</a><article style="max-width:720px;margin-top:16px"><h1>${esc(x.title)}</h1><small>${D(x.publish_at)}</small>${x.cover_url?`<img src="${esc(x.cover_url)}" alt="" style="border-radius:14px;margin:16px 0;width:100%">`:''}<p style="white-space:pre-line">${esc(x.body)}</p>
+  view(`<a href="#/news">← ข่าวสารทั้งหมด</a><article style="max-width:720px;margin-top:16px"><h1>${rich(x.title)}</h1><small>${D(x.publish_at)}</small>${x.cover_url?`<img src="${esc(x.cover_url)}" alt="" style="border-radius:14px;margin:16px 0;width:100%">`:''}<p style="white-space:pre-line">${rich(x.body)}</p>
   <div class="btns"><button class="p" onclick="like('${id}')">ถูกใจ (${count||0})</button><button onclick="report('announcement','${id}')">รายงานประกาศนี้</button></div></article>${await comments('announcement',id)}`);
 }
 async function like(id){try{await q(db.from('announcement_likes').insert({announcement_id:id,client_id:cid}));toast('ขอบคุณที่กดถูกใจ')}catch(e){toast(e.code=='23505'?'คุณกดถูกใจประกาศนี้แล้ว':'ถูกใจไม่สำเร็จ ลองอีกครั้ง',1)}route()}
@@ -295,17 +365,17 @@ async function sendC(ev,t,id){
   if(f.get('website'))return false;
   if(Date.now()-(+localStorage.getItem('lc')||0)<30000)return toast('รอสักครู่ก่อนส่งความคิดเห็นถัดไป',1),false;
   b.disabled=true;
-  try{await q(db.from('comments').insert({target_type:t,target_id:id,name:f.get('name').trim(),body:f.get('body').trim()}));localStorage.setItem('lc',Date.now());toast('ส่งความคิดเห็นแล้ว');t=='event'?evDlg(id):route()}
+  try{await q(db.from('comments').insert({target_type:t,target_id:id,name:f.get('name').trim(),body:f.get('body').trim()}));localStorage.setItem('lc',Date.now());toast('ส่งความคิดเห็นแล้ว');t=='event'?evDlg(id):t=='video'?reelComments(id):route()}
   catch{toast('ส่งความคิดเห็นไม่สำเร็จ',1);b.disabled=false}
   return false;
 }
 
 /* ---------- Calendar ---------- */
 let cal={d:new Date(),mode:'month'};
-const evRow=e=>{const d=new Date(e.starts_at);return`<button class="ev" onclick="evDlg('${e.id}')"><div class="d"><b>${d.getDate()}</b>${d.toLocaleString('th-TH',{month:'short'})}</div><div><b style="color:var(--n)">${esc(e.title)}</b><br><small><span class="dot" style="background:${col(e.color)}"></span>${esc(e.category||'')} ${esc(e.location||'')} · ${D(e.starts_at,{timeStyle:'short'})}</small></div></button>`};
+const evRow=e=>{const d=new Date(e.starts_at);return`<button class="ev" onclick="evDlg('${e.id}')"><div class="d"><b>${d.getDate()}</b>${d.toLocaleString('th-TH',{month:'short'})}</div><div><b style="color:var(--n)">${rich(e.title)}</b><br><small><span class="dot" style="background:${col(e.color)}"></span>${esc(e.category||'')} ${esc(e.location||'')} · ${D(e.starts_at,{timeStyle:'short'})}</small></div></button>`};
 async function evDlg(id){
   const e=EV.find(x=>x.id==id)||(await q(db.from('events').select('*').eq('id',id)))[0];if(!e)return;
-  dlg(`<h2>${esc(e.title)}</h2><p><span class="dot" style="background:${col(e.color)}"></span>${esc(e.category||'')}<br>${D(e.starts_at)}${e.ends_at?' – '+D(e.ends_at):''}<br>${esc(e.location||'')}</p>${e.image_url?`<img src="${esc(e.image_url)}" alt="" class="pimg">`:''}<p style="white-space:pre-line">${esc(e.description||'')}</p>${await comments('event',id)}`);
+  dlg(`<h2>${rich(e.title)}</h2><p><span class="dot" style="background:${col(e.color)}"></span>${esc(e.category||'')}<br>${D(e.starts_at)}${e.ends_at?' – '+D(e.ends_at):''}<br>${esc(e.location||'')}</p>${e.image_url?`<img src="${esc(e.image_url)}" alt="" class="pimg">`:''}<p style="white-space:pre-line">${rich(e.description||'')}</p>${await comments('event',id)}`);
 }
 function dayDlg(y,m,d){const l=EV.filter(e=>{const x=new Date(e.starts_at);return x.getFullYear()==y&&x.getMonth()==m&&x.getDate()==d});dlg(`<h2>${new Date(y,m,d).toLocaleDateString('th-TH',{dateStyle:'long'})}</h2>${l.map(evRow).join('')}`)}
 async function calendar(){
@@ -318,17 +388,72 @@ async function calendar(){
   <div class="cal">${['อา','จ','อ','พ','พฤ','ศ','ส'].map(x=>`<small>${x}</small>`).join('')}${cells}</div>`);
 }
 
-/* ---------- Media ---------- */
+/* ---------- Media: การ์ดแนวตั้ง + ดูแบบปัด ---------- */
+const ytId=u=>(safe(u).match(/(?:youtu\.be\/|[?&]v=|embed\/|shorts\/)([\w-]{11})/)||[])[1];
+const isFile=u=>/\.(mp4|webm)(\?|$)/i.test(safe(u));
+const thumbOf=x=>safe(x.thumb_url)||(ytId(x.video_url)?`https://i.ytimg.com/vi/${ytId(x.video_url)}/hqdefault.jpg`:'');
+const reelCard=x=>{const t=thumbOf(x);return`<a class="rc" href="#/video/${x.id}">${t?`<img src="${esc(t)}" alt="" loading="lazy">`:isFile(x.video_url)?`<video src="${esc(safe(x.video_url))}#t=0.5" muted playsinline preload="metadata"></video>`:''}<b>${rich(x.title)}</b></a>`};
+const allVideos=()=>q(db.from('videos').select('*').eq('published',true).order('created_at',{ascending:false}));
 async function media(){
-  const v=await q(db.from('videos').select('*').eq('published',true).order('created_at',{ascending:false}));
-  view(`<h1>${ico('media')}วิดีโอและคลิป</h1><div class="grid">${v.map(x=>card('#/video/'+x.id,x.thumb_url,x.title,[x.category,D(x.created_at,{dateStyle:'medium'})].filter(Boolean).join(' · '))).join('')}</div>${v.length?'':empty('ยังไม่มีวิดีโอ')}`);
+  const v=await allVideos();
+  view(`<h1>${ico('media')}วิดีโอและคลิป</h1><div class="rg">${v.map(reelCard).join('')}</div>${v.length?'':empty('ยังไม่มีวิดีโอ')}`);
 }
+let RL=null;
+const RI={x:'<path d="M15 5l-7 7 7 7"/>',cm:'<path d="M4 5h16v11H10l-5 4v-4H4z"/>',sh:'<path d="M14 5l6 6-6 6v-4c-6 0-8 2-10 6 0-7 4-10 10-10z"/>',on:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9a4 4 0 010 6"/>',off:'<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6M22 9l-5 6"/>',up:'<path d="M6 14l6-6 6 6"/>',dn:'<path d="M6 10l6 6 6-6"/>'};
+const ri=n=>`<svg viewBox="0 0 24 24" aria-hidden="true">${RI[n]}</svg>`;
+function closeReels(){if(!RL)return;removeEventListener('keydown',RL.key);RL.el.remove();RL=null;document.body.classList.remove('rl')}
 async function video(id){
-  const x=(await q(db.from('videos').select('*').eq('id',id)))[0];
-  if(!x)return view(empty('ไม่พบวิดีโอนี้')+'<a href="#/media">กลับไปหน้าวิดีโอ</a>');
-  const rel=x.category?await q(db.from('videos').select('*').eq('published',true).eq('category',x.category).neq('id',id).order('created_at',{ascending:false}).limit(4)):[];
-  view(`<a href="#/media">← วิดีโอทั้งหมด</a><div style="max-width:800px;margin-top:16px">${embed(x.video_url)}<h1 style="margin-top:16px;font-size:1.8rem">${esc(x.title)}</h1><small>${esc(x.category||'')}</small><p style="white-space:pre-line">${esc(x.description||'')}</p>${await comments('video',id)}${rel.length?`<section class="rel"><h2>คลิปในหมวดเดียวกัน</h2><div class="grid">${rel.map(r=>card('#/video/'+r.id,r.thumb_url,r.title,D(r.created_at,{dateStyle:'medium'}))).join('')}</div></section>`:''}</div>`);
+  const v=await allVideos(),start=v.findIndex(x=>x.id==id);
+  if(start<0)return view(empty('ไม่พบวิดีโอนี้')+'<a href="#/media">กลับไปหน้าวิดีโอ</a>');
+  if((location.hash.split('/')[2]||'')!=id)return;
+  view(`<h1>${ico('media')}วิดีโอและคลิป</h1><div class="rg">${v.map(reelCard).join('')}</div>`);
+  openReels(v,start);
 }
+function openReels(v,start){
+  closeReels();
+  const el=document.createElement('div');el.id='reels';el.setAttribute('role','dialog');el.setAttribute('aria-label','ดูคลิป');
+  el.innerHTML=`<div class="stage"><div class="top"><button data-a="close" aria-label="ปิด">${ri('x')}</button><b>คลิปวง</b><button data-a="mute"></button></div><span class="hint">ปัดขึ้นเพื่อดูคลิปถัดไป</span><div class="rail">${logoUrl()?`<a href="#/" aria-label="FANGWIT BAND"><img src="${esc(logoUrl())}" alt=""></a>`:''}<button data-a="prev" aria-label="คลิปก่อนหน้า">${ri('up')}</button><button data-a="next" aria-label="คลิปถัดไป">${ri('dn')}</button><button data-a="cm" aria-label="ความคิดเห็น">${ri('cm')}</button><button data-a="share" aria-label="แชร์">${ri('sh')}</button></div></div>`;
+  document.body.append(el);document.body.classList.add('rl');
+  const stage=el.firstChild,n=v.length,at=k=>v[((k%n)+n)%n],slides=new Map();
+  let pos=start,muted=true,busy=false,y0=null,dy=0,wheelT=0;
+  const make=k=>{const x=at(k),d=document.createElement('div'),ig=igm(safe(x.video_url));d.className='sl'+(ig?' ig':'');
+    d.innerHTML=`<div class="med"></div><div class="sw"></div>${ig?'<div class="edge l"></div><div class="edge r"></div>':''}<div class="inf"><b>${rich(x.title)}</b>${x.description?`<p>${rich(x.description)}</p>`:''}</div>`;
+    stage.append(d);slides.set(k,d);idle(d,x);return d};
+  const idle=(d,x)=>{const m=d.firstChild,t=thumbOf(x);m.innerHTML=isFile(x.video_url)?`<video src="${esc(safe(x.video_url))}" ${t?`poster="${esc(t)}"`:''} loop muted playsinline preload="metadata"></video>`:t?`<img class="poster" src="${esc(t)}" alt="">`:''};
+  const play=(d,x)=>{const m=d.firstChild,u=safe(x.video_url),yt=ytId(u),ig=igm(u),f=m.querySelector('video');
+    if(f){f.muted=muted;f.play().catch(()=>{f.muted=muted=true;label();f.play().catch(()=>{})})}
+    else if(yt)m.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${yt}?autoplay=1&mute=${muted?1:0}&playsinline=1&loop=1&playlist=${yt}&controls=0&rel=0&enablejsapi=1" allow="autoplay; encrypted-media" title="วิดีโอ"></iframe>`;
+    else if(ig)m.innerHTML=`<div class="igw"><iframe src="https://www.instagram.com/${ig[1].toLowerCase()=='p'?'p':'reel'}/${ig[2]}/embed/" scrolling="no" allow="autoplay; encrypted-media" title="Instagram Reels"></iframe></div>`;
+    else m.innerHTML=`<a class="btn glow" href="${esc(u)}" target="_blank" rel="noopener noreferrer" style="position:relative;z-index:2">เปิดวิดีโอ</a>`};
+  const yt=(d,func)=>d.querySelector('iframe[src*="youtube"]')?.contentWindow.postMessage(JSON.stringify({event:'command',func,args:[]}),'*');
+  const label=()=>{const b=el.querySelector('[data-a=mute]');b.innerHTML=ri(muted?'off':'on');b.setAttribute('aria-label',muted?'เปิดเสียง':'ปิดเสียง')};
+  const place=(offset,anim)=>slides.forEach((d,k)=>{d.classList.toggle('an',!!anim);d.style.transform=`translateY(calc(${(k-pos)*100}% + ${offset}px))`});
+  const settle=()=>{
+    slides.forEach((d,k)=>{if(Math.abs(k-pos)>1){d.remove();slides.delete(k)}});
+    for(const k of[pos-1,pos,pos+1])if(!slides.has(k))make(k);
+    slides.forEach((d,k)=>{if(k!=pos)idle(d,at(k))});
+    place(0);play(slides.get(pos),at(pos));history.replaceState(null,'','#/video/'+at(pos).id);busy=false};
+  const go=step=>{if(busy)return;busy=true;pos+=step;place(0,true);setTimeout(settle,340)};
+  const actions={close:()=>{location.hash='#/media'},prev:()=>go(-1),next:()=>go(1),
+    mute:()=>{muted=!muted;const d=slides.get(pos),f=d.querySelector('video');if(f){f.muted=muted;f.play().catch(()=>{})}yt(d,muted?'mute':'unMute');label();if(d.classList.contains('ig'))toast('คลิป Instagram ให้กดเสียงในตัวคลิป')},
+    cm:()=>reelComments(at(pos).id),
+    share:async()=>{const url=location.href;try{if(navigator.share)await navigator.share({title:plain(at(pos).title),url});else{await navigator.clipboard.writeText(url);toast('คัดลอกลิงก์แล้ว')}}catch{}}};
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)return actions[b.dataset.a]();
+    const p=e.target.closest('.inf p');if(p)return p.classList.toggle('all')});
+  stage.addEventListener('pointerdown',e=>{if(busy||!e.target.closest('.sw,.edge,.inf')||e.target.closest('.inf p.all'))return;y0=e.clientY;dy=0;e.target.setPointerCapture(e.pointerId)});
+  stage.addEventListener('pointermove',e=>{if(y0===null)return;dy=e.clientY-y0;place(dy)});
+  const end=e=>{if(y0===null)return;y0=null;
+    if(Math.abs(dy)>60)return go(dy<0?1:-1);
+    place(0,true);
+    if(Math.abs(dy)<8&&e.type=='pointerup'&&e.target.closest('.sw')){const d=slides.get(pos),f=d.querySelector('video');
+      if(f){f.paused?f.play():f.pause()}else if(d.querySelector('iframe')){d.dataset.p=d.dataset.p?'':'1';yt(d,d.dataset.p?'pauseVideo':'playVideo')}}};
+  stage.addEventListener('pointerup',end);stage.addEventListener('pointercancel',end);
+  el.addEventListener('wheel',e=>{e.preventDefault();if(Math.abs(e.deltaY)<20)return;const t=Date.now();if(t-wheelT>550)go(e.deltaY>0?1:-1);wheelT=t},{passive:false});
+  const key=e=>{if($('#dlg').open)return;if(e.key=='ArrowDown'){e.preventDefault();go(1)}if(e.key=='ArrowUp'){e.preventDefault();go(-1)}if(e.key=='Escape')actions.close()};
+  addEventListener('keydown',key);
+  RL={el,key};label();settle();
+}
+async function reelComments(id){try{dlg(await comments('video',id))}catch{toast('โหลดความคิดเห็นไม่สำเร็จ',1)}}
 
 /* ---------- Recruitment ---------- */
 const rf=(f,cats,ins)=>{const n=`name="${esc(f.key)}"${f.req?' required':''}`,L=esc(f.label);
@@ -341,8 +466,8 @@ async function recruit(){
   if(!r)return view(`<h1>${ico('recruit')}รับสมัครสมาชิก</h1>${empty('ยังไม่มีประกาศรับสมัคร')}`);
   const open=r.is_open&&(!r.start_date||r.start_date<=t)&&(!r.end_date||r.end_date>=t),ins=(r.instruments||'').split(',').map(s=>s.trim()).filter(Boolean);
   RF=r.form_fields&&r.form_fields.length?r.form_fields:DEF;
-  view(`<h1>${ico('recruit')}${esc(r.title)}</h1>${safe(r.image_url)?`<img src="${esc(safe(r.image_url))}" alt="" style="border-radius:16px;max-width:560px;width:100%">`:''}<p><small>${r.start_date?'เปิดรับ '+D(r.start_date,{dateStyle:'medium'}):''} ${r.end_date?'– '+D(r.end_date,{dateStyle:'medium'}):''}</small></p><p style="white-space:pre-line">${esc(r.description||'')}</p>
-  ${r.requirements?`<section class="gold"><h2>คุณสมบัติ</h2><p style="white-space:pre-line">${esc(r.requirements)}</p></section>`:''}
+  view(`<h1>${ico('recruit')}${rich(r.title)}</h1>${safe(r.image_url)?`<img src="${esc(safe(r.image_url))}" alt="" style="border-radius:16px;max-width:560px;width:100%">`:''}<p><small>${r.start_date?'เปิดรับ '+D(r.start_date,{dateStyle:'medium'}):''} ${r.end_date?'– '+D(r.end_date,{dateStyle:'medium'}):''}</small></p><p style="white-space:pre-line">${rich(r.description||'')}</p>
+  ${r.requirements?`<section class="gold"><h2>คุณสมบัติ</h2><p style="white-space:pre-line">${rich(r.requirements)}</p></section>`:''}
   ${open?`<section><h2>${ico('star')}สมัครเข้าร่วมวง</h2><form onsubmit="return apply(event,'${r.id}')">${RF.map(f=>rf(f,cats,ins)).join('')}<input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><button>ส่งใบสมัคร</button></form></section>`:'<p class="st">ขณะนี้ปิดรับสมัคร ติดตามประกาศรอบถัดไปได้ที่หน้าข่าวสาร</p>'}`);
 }
 async function apply(ev,rid){
@@ -381,6 +506,16 @@ const T={
   reports:{t:'รายงาน',noadd:1,l:r=>`[${r.status}] ${r.target_type}: ${r.reason}`,f:[['target_type','ประเภท'],['target_id','รหัสเนื้อหา'],['reason','เหตุผล','area'],['status','สถานะ',ST]]},
   contact_links:{t:'ช่องทางติดต่อ',o:'sort',asc:1,l:r=>r.label+' → '+r.url,f:[['label','ชื่อช่องทาง','text',1],['url','URL','url',1],['sort','ลำดับ','num']]},
 };
+const COLORS=[['c_cta_bg','ปุ่มสมัครเข้าวง (พื้น)','#1d5fe0'],['c_cta_text','ปุ่มสมัครเข้าวง (ตัวอักษร)','#ffffff'],['c_btn_bg','ปุ่มรองสีขาว (พื้น)','#ffffff'],['c_btn_text','ปุ่มรอง (ตัวอักษร)','#0b2a7a'],['c_btn_border','ปุ่มรอง (เส้นขอบ)','#3b82f6'],['c_main_bg','ปุ่มทึบอื่น ๆ เช่น บันทึก/ส่ง (พื้น)','#1d5fe0'],['c_main_text','ปุ่มทึบอื่น ๆ (ตัวอักษร)','#ffffff'],['c_header','แถบเมนูด้านบน','#0b2a7a'],['c_heading','หัวข้อ (โหมดสว่าง)','#0b2a7a'],['c_text','ตัวอักษรทั่วไป (โหมดสว่าง)','#0f172a']];
+function applyColors(){
+  const hx=k=>/^#[0-9a-f]{6}$/i.test(S[k]||'')?S[k]:'';
+  const vars=Object.entries({c_cta_bg:'--cbg',c_cta_text:'--ctx',c_btn_bg:'--obg',c_btn_text:'--otx',c_btn_border:'--obd',c_main_bg:'--pbg',c_main_text:'--ptx'}).filter(([k])=>hx(k)).map(([k,v])=>v+':'+hx(k)).join(';');
+  let css=vars?`html:root,html[data-theme]{${vars}}`:'';
+  if(hx('c_header'))css+=`html header,html[data-theme] header,html[data-theme] nav{background:${hx('c_header')}}@media(min-width:820px){html[data-theme] nav{background:transparent}}`;
+  if(hx('c_heading'))css+=`html[data-theme=light] :is(main h1,main h2,main h3,.card b,.tile){color:${hx('c_heading')}}`;
+  if(hx('c_text'))css+=`html[data-theme=light] body,html[data-theme=light] .intro :is(p,h2){color:${hx('c_text')}}`;
+  let t=$('#uc');if(!t){t=document.createElement('style');t.id='uc';document.head.append(t)}t.textContent=css}
+const colorFields=()=>`<h2>สีของเว็บไซต์</h2>${COLORS.map(([k,l,d])=>`<div class="cset"><span>${l}</span><input type="color" name="${k}" value="${/^#[0-9a-f]{6}$/i.test(S[k]||'')?S[k]:d}" aria-label="${l}" oninput="this.nextElementSibling.firstElementChild.checked=false"><label class="ck"><input type="checkbox" name="${k}_def" ${S[k]?'':'checked'}> ใช้สีเดิม</label></div>`).join('')}`;
 const SITE=[['logo_url','โลโก้บน Header (ลิงก์หรืออัปโหลด PNG)','img'],['hero_title','ชื่อบนหน้าแรก'],['hero_subtitle','ข้อความใต้ชื่อ'],['hero_image','ภาพปกหน้าแรก','img'],['about','ข้อความแนะนำวง','area']];
 async function admin(){
   const{data:{session}}=await db.auth.getSession();
@@ -395,20 +530,29 @@ let ROWS=[];
 async function adm(k){
   at=k;view(empty('กำลังโหลด…'));
   try{
-    if(k=='site'){await settings();return view(panel()+`<form onsubmit="return saveSite(event)">${SITE.map(f=>fld(f,S[f[0]])).join('')}<button>บันทึก</button></form>`)}
+    if(k=='site'){await settings();return view(panel()+`<form onsubmit="return saveSite(event)">${SITE.map(f=>fld(f,S[f[0]],1)).join('')}${colorFields()}<button>บันทึก</button></form>`)}
     const c=T[k];ROWS=await q(db.from(k).select('*').order(c.o||'created_at',{ascending:!!c.asc}).limit(500));
-    view(panel()+`<div class="row"><input placeholder="ค้นหา" aria-label="ค้นหา" oninput="document.querySelectorAll('.row[data-i]').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase()))">${c.noadd?'':`<button class="p" onclick="edit('${k}')">เพิ่ม</button>`}</div>${ROWS.map(r=>`<div class="row" data-i><span>${esc(c.l(r))}</span><button onclick="edit('${k}','${r.id}')">แก้ไข</button><button class="del" onclick="del('${k}','${r.id}')">ลบ</button></div>`).join('')||empty('ยังไม่มีข้อมูล')}`);
+    view(panel()+`<div class="row"><input placeholder="ค้นหา" aria-label="ค้นหา" oninput="document.querySelectorAll('.row[data-i]').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase()))">${c.noadd?'':`<button class="p" onclick="edit('${k}')">เพิ่ม</button>`}</div>${ROWS.map(r=>`<div class="row" data-i><span>${esc(plain(c.l(r)))}</span><button onclick="edit('${k}','${r.id}')">แก้ไข</button><button class="del" onclick="del('${k}','${r.id}')">ลบ</button></div>`).join('')||empty('ยังไม่มีข้อมูล')}`);
   }catch(e){console.error(e);view(panel()+'<p class="st err">โหลดไม่สำเร็จ</p>')}
 }
 const loc=v=>v?new Date(new Date(v)-new Date(v).getTimezoneOffset()*6e4).toISOString().slice(0,16):'';
 let REF={};
 const fr=f=>`<div class="fr" data-key="${esc(f.key)}"><input class="fl" value="${esc(f.label)}" placeholder="ชื่อช่อง" aria-label="ชื่อช่อง"><select class="ft" aria-label="ชนิดช่อง">${[['text','ข้อความสั้น'],['textarea','ข้อความยาว'],['select','ตัวเลือก'],['category','เลือกหมวดเครื่องดนตรี (มีรูป)']].map(([a,b])=>`<option value="${a}" ${a==f.type?'selected':''}>${b}</option>`).join('')}</select><input class="fo" value="${esc(f.opts||'')}" placeholder="ตัวเลือก คั่นด้วย , (เฉพาะชนิดตัวเลือก)" aria-label="ตัวเลือก"><label class="ck"><input type="checkbox" class="fq" ${f.req?'checked':''}> จำเป็นต้องกรอก</label><button type="button" class="del" onclick="this.closest('.fr').remove()">ลบช่องนี้</button></div>`;
 function fbAdd(b){b.previousElementSibling.insertAdjacentHTML('beforeend',fr({key:'f_'+Math.random().toString(36).slice(2,8),label:'',type:'text'}))}
-function fld([k,l,t='text',req],v){
+const COLORABLE=['title','body','description','requirements','intro','bio','experience','hero_title','hero_subtitle','about'];
+const cbar=v=>`<span class="cbar"><input type="color" value="#e11d48" aria-label="เลือกสีตัวอักษร"><button type="button" onclick="paint(this)">ใส่สีคำที่เลือก</button><button type="button" onclick="paint(this,1)">ล้างสี</button></span><small>ลากเลือกคำในช่อง แล้วกด "ใส่สีคำที่เลือก"</small><span class="cprev">${rich(v)}</span>`;
+function paint(b,clear){
+  const w=b.closest('.cw'),i=w.querySelector('.ct-in'),c=w.querySelector('.cbar input').value,a=i.selectionStart,z=i.selectionEnd;
+  if(clear)i.value=plain(i.value);
+  else{if(a==z)return toast('ลากเลือกคำที่ต้องการใส่สีก่อน',1);const sel=plain(i.value.slice(a,z));if(/\[|\]/.test(sel))return toast('เลือกเฉพาะข้อความ ไม่รวมรหัสสีเดิม (หรือกดล้างสีก่อน)',1);i.value=i.value.slice(0,a)+`[${c}]${sel}[/]`+i.value.slice(z)}
+  w.querySelector('.cprev').innerHTML=rich(i.value)}
+const prevC=i=>i.closest('.cw').querySelector('.cprev').innerHTML=rich(i.value);
+function fld([k,l,t='text',req],v,colorable){
   const n=`name="${k}"${req?' required':''}`;
+  if(colorable&&COLORABLE.includes(k))return`<div class="cw vsrc"><label>${l}${t=='area'?`<textarea class="ct-in" ${n} oninput="prevC(this)">${esc(v)}</textarea>`:`<input class="ct-in" ${n} value="${esc(v)}" oninput="prevC(this)">`}</label>${cbar(v)}</div>`;
   if(t=='area')return`<label>${l}<textarea ${n}>${esc(v)}</textarea></label>`;
   if(t=='bool')return`<label class="ck"><input type="checkbox" name="${k}" ${(v??(k=='active'))?'checked':''}> ${l}</label>`;
-  if(t=='img')return`<label>${l}<input type="url" ${n} value="${esc(v)}" placeholder="วางลิงก์รูป https://... (ประหยัดพื้นที่เว็บ)" oninput="pv(this)"><input type="file" accept="image/jpeg,image/png,image/webp" onchange="up(this)" aria-label="หรือเลือกไฟล์รูป"><progress hidden max="1"></progress><small>วางลิงก์รูป หรือเลือกไฟล์ (JPG/PNG/WebP ไม่เกิน 20 MB ระบบย่อให้)</small><img class="pv" src="${esc(v)}" alt="" ${v?'':'hidden'}></label>`;
+  if(t=='img')return`<label>${l}<input type="url" ${n} value="${esc(v)}" placeholder="วางลิงก์รูป https://... (ประหยัดพื้นที่เว็บ)" oninput="pv(this)"><input type="file" accept="image/jpeg,image/png,image/webp" onchange="up(this)" aria-label="หรือเลือกไฟล์รูป"><progress hidden max="1"></progress><small>วางลิงก์รูป หรือเลือกไฟล์ (JPG/PNG/WebP ไม่เกิน 20 MB ระบบย่อให้)</small>${k=='logo_url'?'<span class="ck"><input type="checkbox" class="rmbg"> ลบพื้นหลังตารางหมากรุก/สีพื้น (ติ๊กก่อนเลือกไฟล์)</span>':''}<img class="pv" src="${esc(v)}" alt="" ${v?'':'hidden'}></label>`;
   if(t=='vid')return`<div class="vsrc"><b>${l}</b><select aria-label="วิธีเพิ่มวิดีโอ" onchange="vsrc(this)"><option value="link">วางลิงก์ Instagram Reels / YouTube</option><option value="file">อัปโหลดไฟล์วิดีโอ (MP4/WebM)</option></select>
 <label class="vl"><input type="url" name="${k}" value="${esc(v)}" placeholder="https://www.instagram.com/reel/..." onchange="vprev(this)"><small>Reels ต้องมาจากบัญชีสาธารณะ ลองเปิดลิงก์ในหน้าต่างไม่ล็อกอินก่อน</small></label>
 <label class="vf" hidden><input type="file" accept="video/mp4,video/webm" onchange="upv(this)"><progress hidden max="1"></progress><small>ไม่เกิน 50 MB ถ้าใหญ่กว่านี้ให้ใช้ลิงก์แทน</small></label><div class="vp">${v?embed(v):''}</div></div>`;
@@ -427,7 +571,7 @@ function fld([k,l,t='text',req],v){
 async function edit(k,id){
   const c=T[k],r=ROWS.find(x=>x.id==id)||{};
   for(const f of c.f)if(f[2]?.startsWith('ref:')){const t=f[2].slice(4);REF[t]=await q(db.from(t).select('id,name').order('sort'))}
-  dlg(`<h2>${id?'แก้ไข':'เพิ่ม'}${c.t}</h2><form onsubmit="return save(event,'${k}','${id||''}')">${c.f.map(f=>fld(f,r[f[0]])).join('')}<button>บันทึก</button></form>`);
+  dlg(`<h2>${id?'แก้ไข':'เพิ่ม'}${c.t}</h2><form onsubmit="return save(event,'${k}','${id||''}')">${c.f.map(f=>fld(f,r[f[0]],!['applications','comments','reports'].includes(k))).join('')}<button>บันทึก</button></form>`);
 }
 async function save(ev,k,id){
   ev.preventDefault();const f=new FormData(ev.target),b=ev.target.querySelector('button'),o={};
@@ -446,7 +590,9 @@ async function save(ev,k,id){
   return false;
 }
 async function del(k,id){if(!confirm('ลบรายการนี้ถาวร? ไม่สามารถกู้คืนได้'))return;try{await q(db.from(k).delete().eq('id',id));toast('ลบแล้ว');adm(k)}catch{toast('ลบไม่สำเร็จ',1)}}
-async function saveSite(ev){ev.preventDefault();const f=new FormData(ev.target);try{await q(db.from('site_settings').upsert(SITE.map(([k])=>({key:k,value:f.get(k)||''})),{onConflict:'key'}));toast('บันทึกแล้ว')}catch{toast('บันทึกไม่สำเร็จ',1)}return false}
+async function saveSite(ev){ev.preventDefault();const f=new FormData(ev.target);
+  const rows=[...SITE.map(([k])=>({key:k,value:f.get(k)||''})),...COLORS.map(([k])=>({key:k,value:f.has(k+'_def')?'':f.get(k)}))];
+  try{await q(db.from('site_settings').upsert(rows,{onConflict:'key'}));await settings();applyColors();setLogo();toast('บันทึกแล้ว')}catch(e){console.error(e);toast('บันทึกไม่สำเร็จ: '+(e.message||''),1)}return false}
 const MB=1048576,hex=async(f,n=12)=>[...new Uint8Array(await f.slice(0,n).arrayBuffer())].map(x=>x.toString(16).padStart(2,'0')).join('');
 const sniff=async f=>{const h=await hex(f);return h.startsWith('ffd8ff')?'image/jpeg':h.startsWith('89504e47')?'image/png':(h.startsWith('52494646')&&h.slice(16,24)=='57454250')?'image/webp':''};
 const sniffV=async f=>{const h=await hex(f);return h.slice(8,16)=='66747970'?'video/mp4':h.startsWith('1a45dfa3')?'video/webm':''};
@@ -461,13 +607,29 @@ async function upFile(blob,p,type,onp){
     x.onerror=()=>no(Error('เครือข่ายขัดข้อง'));x.send(blob)})}
 const shrink=async(f,type)=>{try{const bm=await createImageBitmap(f),k=Math.min(1,2400/Math.max(bm.width,bm.height)),c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);
   const o=await new Promise(r=>c.toBlob(r,'image/webp',.85));return o&&o.type=='image/webp'&&o.size<f.size?o:f}catch{return f}};
+/* ลบพื้นหลังสีเทา/ขาวที่ติดมากับรูป โดยไล่จากขอบรูปเข้าไป แล้วตัดขอบว่างออก */
+async function cutBg(f){
+  const bm=await createImageBitmap(f),k=Math.min(1,800/Math.max(bm.width,bm.height)),c=document.createElement('canvas'),W=c.width=Math.round(bm.width*k),H=c.height=Math.round(bm.height*k),g=c.getContext('2d');
+  g.drawImage(bm,0,0,W,H);const im=g.getImageData(0,0,W,H),d=im.data,edge=[];
+  for(let x=0;x<W;x++)edge.push(x,(H-1)*W+x);for(let y=0;y<H;y++)edge.push(y*W,y*W+W-1);
+  const neutral=p=>{const i=p*4;return Math.max(d[i],d[i+1],d[i+2])-Math.min(d[i],d[i+1],d[i+2])<20},lum=p=>(d[p*4]+d[p*4+1]+d[p*4+2])/3;
+  const L=edge.filter(p=>d[p*4+3]>200&&neutral(p)).map(lum).sort((a,b)=>a-b);
+  if(L.length<edge.length*.5)return f;
+  const lo=L[Math.floor(L.length*.02)]-10,hi=L[Math.floor(L.length*.98)]+10,seen=new Uint8Array(W*H),st=edge.slice();
+  while(st.length){const p=st.pop();if(seen[p])continue;seen[p]=1;
+    if(d[p*4+3]>20&&!(neutral(p)&&lum(p)>=lo&&lum(p)<=hi))continue;
+    d[p*4+3]=0;const x=p%W;if(x>0)st.push(p-1);if(x<W-1)st.push(p+1);if(p>=W)st.push(p-W);if(p<W*(H-1))st.push(p+W)}
+  let x0=W,y0=H,x1=0,y1=0;for(let p=0;p<W*H;p++)if(d[p*4+3]>20){const x=p%W,y=p/W|0;x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
+  if(x1<=x0||y1<=y0)return f;
+  g.putImageData(im,0,0);const o=document.createElement('canvas');o.width=x1-x0+1;o.height=y1-y0+1;o.getContext('2d').drawImage(c,x0,y0,o.width,o.height,0,0,o.width,o.height);
+  return new Promise(r=>o.toBlob(b=>r(b||f),'image/png'))}
 const busy=(el,on)=>{el.disabled=on;const f=el.form;if(f)f.querySelectorAll('button').forEach(b=>b.disabled=on)};
 async function up(inp){
   const file=inp.files[0];if(!file)return;const l=inp.parentElement,pg=l.querySelector('progress'),img=l.querySelector('img');
   if(file.size>20*MB){inp.value='';return toast(`ไฟล์ใหญ่ ${(file.size/MB).toFixed(1)} MB เกินขีดจำกัด 20 MB`,1)}
   const real=await sniff(file);if(!real){inp.value='';return toast('ไฟล์นี้ไม่ใช่รูป JPG/PNG/WebP จริง',1)}
   img.src=URL.createObjectURL(file);img.hidden=false;busy(inp,1);pg.hidden=false;pg.value=0;
-  try{const b=await shrink(file,real),t=b.type||real,u=await upFile(b,crypto.randomUUID()+'.'+t.split('/')[1],t,v=>pg.value=v);
+  try{const src=l.querySelector('.rmbg')?.checked?await cutBg(file):file;if(src!==file)img.src=URL.createObjectURL(src);const b=await shrink(src,src.type||real),t=b.type||real,u=await upFile(b,crypto.randomUUID()+'.'+t.split('/')[1],t,v=>pg.value=v);
     l.querySelector('[type=url]').value=u;toast(`อัปโหลดแล้ว (${(b.size/MB).toFixed(2)} MB) กด "บันทึก" เพื่อใช้รูปนี้`)}
   catch(e){console.error(e);toast('อัปโหลดไม่สำเร็จ: '+e.message,1);img.hidden=true}
   pg.hidden=true;busy(inp,0)}
@@ -492,7 +654,7 @@ function fab(c){
   document.addEventListener('click',e=>{if(!F.contains(e.target))t(0)});document.addEventListener('keydown',e=>e.key=='Escape'&&t(0));F.addEventListener('click',e=>{if(e.target.closest('#fl a'))t(0)})}
 async function settings(){S=Object.fromEntries((await q(db.from('site_settings').select('*'))).map(x=>[x.key,x.value]))}
 
-(async()=>{if(db){try{await settings()}catch{}setLogo();foot()}route()})();
+(async()=>{if(db){try{await settings()}catch{}applyColors();setLogo();foot()}route()})();
 </script>
 </body>
 </html>
