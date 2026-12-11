@@ -245,6 +245,69 @@ html[data-theme=dark] #toast.ok{background:#16a34a;color:#fff}html[data-theme=da
 .kf>div{flex:1;min-width:0}.kf b{display:block;color:var(--n);font-weight:600;overflow-wrap:anywhere;line-height:1.35}.kf small{color:var(--b);display:block}
 .kgo{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:12px;font-weight:600;white-space:nowrap;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0)) var(--pbg);color:var(--ptx)}
 [data-theme=dark] .kc{background:#111c36;border-color:var(--l)}
+/* ===== v5: สีข้อความ 2 โหมด, แบนเนอร์ไม่ตัดภาพ, หน้าติดต่อ, ยืนยันลบ ===== */
+.tc{color:var(--cl)}html[data-theme=dark] .tc{color:var(--cd)}
+html .rc .tc,html #reels .tc{color:var(--cd)}
+.car{transition:height .4s ease}
+.trk{align-items:flex-start}
+.trk>*{display:block;text-align:center;background:var(--s)}
+html .trk img{width:100%;height:auto;aspect-ratio:auto;max-height:80dvh;object-fit:contain;margin:0 auto}
+dialog.cfm{max-width:420px}
+dialog.cfm p{margin:0 0 18px}
+html:root button.dbtn{background:#b42318;color:#fff;border-color:#b42318}
+html:root button.dbtn:hover{background:#912018}
+.ctw{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:22px;background:linear-gradient(135deg,#f4f8ff,#e6f1ff)}
+[data-theme=dark] .ctw{background:linear-gradient(135deg,#121e3a,#0e1830)}
+.ctw .cbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.ctw.hb::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.84)}
+[data-theme=dark] .ctw.hb::after{background:rgba(8,14,32,.82)}
+.ct{display:grid;gap:24px;align-items:start}
+@media(min-width:900px){.ct.two{grid-template-columns:1fr 1fr;gap:32px}.ctw{padding:40px}}
+.ct h1{font-size:clamp(1.8rem,5vw,2.8rem);font-style:normal}
+.ct h1 .gt{display:block;background:linear-gradient(90deg,#4f8bff,#b07cff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.ct .ds{color:var(--m);font-size:1.05rem;white-space:pre-line;margin:0}
+.ctb{border:1px solid var(--l);border-radius:20px;padding:18px 20px;background:rgba(255,255,255,.72);margin-top:16px;box-shadow:0 10px 24px -14px rgba(11,42,122,.25)}
+[data-theme=dark] .ctb,[data-theme=dark] .pfc{background:rgba(17,28,54,.75)}
+.ctb h3{display:flex;align-items:center;margin:0 0 8px}
+.ctb ul{margin:0;padding-left:20px;color:var(--m)}
+.cti{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.cti b{display:flex;align-items:center;color:var(--n)}.cti a{overflow-wrap:anywhere}
+.ctl{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.ctc{--bc:#6ea8ff;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:28px 16px;border-radius:24px;text-decoration:none;color:var(--n);border:1.5px solid color-mix(in srgb,var(--bc) 55%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--bc) 16%,#fff),color-mix(in srgb,var(--bc) 4%,#fff));box-shadow:0 10px 24px -14px var(--bc);transition:transform .2s,box-shadow .2s}
+.ctc:hover{transform:translateY(-4px);box-shadow:0 18px 32px -12px var(--bc)}
+[data-theme=dark] .ctc{background:linear-gradient(160deg,color-mix(in srgb,var(--bc) 24%,#0f1a33),#0f1a33)}
+.ctc i{width:70px;height:70px;border-radius:50%;display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--bc) 22%,transparent)}
+.ctc svg{width:34px;height:34px;stroke:var(--bc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ctc b{display:block;font:600 1.1rem Kanit,sans-serif;color:var(--n)}
+.ctc small{display:block;color:var(--m)}
+.ctl.ls{grid-template-columns:1fr}
+.ctl.ls .ctc{flex-direction:row;text-align:left;padding:14px 18px;gap:14px}
+.ctl.ls .ctc i{width:52px;height:52px}
+.pfc{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:14px;padding:22px;border-radius:24px;border:1px solid var(--l);background:rgba(255,255,255,.72)}
+.pfc img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:4px solid var(--b);flex:none}
+.pfc>div{flex:1;min-width:180px}.pfc h2{margin:0 0 6px}.pfc p{margin:0;color:var(--m);white-space:pre-line}
+/* ===== v6: แบนเนอร์เต็มแถวไม่ตัดภาพ, หน้าติดต่อ, ตัวอย่างสี 2 โหมด ===== */
+html .car{max-width:none;width:100%;border-radius:12px}
+.cprev{display:grid;gap:8px;grid-template-columns:1fr 1fr;background:none;padding:0}
+.pv1,.pv2{display:block;border-radius:10px;padding:8px 12px;border:1px solid var(--l)}
+.pv1{background:#fff;color:#0f172a}.pv2{background:#0a1020;color:#e6edfb}
+.cprev small{display:block;opacity:.6;font-size:.72rem}
+@media(max-width:520px){.cprev{grid-template-columns:1fr}}
+html .ctw .ctc{border-radius:var(--cr,24px)}
+.ctw.t-p{background:linear-gradient(135deg,#f3f1ff,#e1defe)}.ctw.t-i{background:linear-gradient(135deg,#fff3f8,#ffdfee)}.ctw.t-g{background:linear-gradient(135deg,#effcf6,#d8f6e7)}.ctw.t-w{background:#fff;border:1px solid var(--l)}
+[data-theme=dark] .ctw.t-p{background:linear-gradient(135deg,#1a1840,#12112d)}[data-theme=dark] .ctw.t-i{background:linear-gradient(135deg,#2c1226,#1a0d17)}[data-theme=dark] .ctw.t-g{background:linear-gradient(135deg,#0f2a22,#0b1a16)}[data-theme=dark] .ctw.t-w{background:#0e1830}
+.ctc i .cic{width:70%;height:70%;object-fit:contain;border-radius:50%}
+.ctc.big{grid-column:1/-1;flex-direction:row;text-align:left;gap:18px;padding:22px 24px;border:0;color:#fff}
+html .ctc.big,html[data-theme=dark] .ctc.big{background:var(--g,linear-gradient(135deg,var(--bc),color-mix(in srgb,var(--bc) 55%,#7b5cff)));box-shadow:0 16px 30px -14px var(--bc)}
+.ctc.big>div{flex:1;min-width:0}.ctc.big i{width:68px;height:68px;background:rgba(255,255,255,.22)}.ctc.big svg{stroke:#fff}
+.ctc.big b{color:#fff;font-size:1.25rem}.ctc.big small{color:rgba(255,255,255,.9)}
+.cgo{flex:none;padding:10px 18px;border-radius:999px;background:#fff;color:#1d2b5a;font-weight:600;white-space:nowrap;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+@media(max-width:560px){.ctc.big{flex-wrap:wrap}.cgo{width:100%;text-align:center}}
+.ctl.d2 .ctc{box-shadow:inset 0 2px 0 rgba(255,255,255,.7),0 14px 22px -10px var(--bc),0 4px 0 color-mix(in srgb,var(--bc) 65%,#000)}
+.ctl.d2 .ctc:hover{transform:translateY(-6px)}
+.ctl.d3 .ctc{box-shadow:0 0 0 1px var(--bc),0 0 24px -2px var(--bc)}
+.ctl.d4 .ctc:not(.big){box-shadow:none;background:transparent}
+.dch{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.dch span{display:flex;align-items:center;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -264,9 +327,17 @@ const SB_URL='https://jgtygrswafvmtheqqkfu.supabase.co', SB_KEY='sb_publishable_
 const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{try{const x=new URL(String(u).trim());return['http:','https:'].includes(x.protocol)?x.href:''}catch{return''}};
-const CR=/\[(#[0-9a-f]{6})\]([\s\S]*?)\[\/\]/gi;
-const rich=s=>esc(s).replace(CR,'<span style="color:$1">$2</span>');
-const plain=s=>String(s??'').replace(CR,'$2');
+const CR=/\[(#[0-9a-f]{6})(?:\|(#[0-9a-f]{6}))?\]([\s\S]*?)\[\/\]/gi;
+const lumOf=h=>{const n=parseInt(h.slice(1),16),f=v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)};return .2126*f(n>>16)+.7152*f((n>>8)&255)+.0722*f(n&255)};
+const mixTo=(h,t,p)=>{const n=parseInt(h.slice(1),16);return'#'+[n>>16,(n>>8)&255,n&255].map(v=>Math.round(v+(t-v)*p).toString(16).padStart(2,'0')).join('')};
+const forLight=h=>lumOf(h)>.5?mixTo(h,0,.65):h;
+const forDark=h=>lumOf(h)<.12?mixTo(h,255,.7):h;
+/* สีข้อความ: [#สว่าง|#มืด]ข้อความ[/] หรือ [#สี]ข้อความ[/] (ระบบปรับให้อ่านออกในอีกโหมดอัตโนมัติ) */
+const okL=h=>{for(let i=0;i<8&&lumOf(h)>.3;i++)h=mixTo(h,0,.25);return h},okD=h=>{for(let i=0;i<8&&lumOf(h)<.12;i++)h=mixTo(h,255,.25);return h};
+const richM=(s,m)=>esc(s).replace(CR,(x,a,b,t)=>{a=a.toLowerCase();const l=okL(b?a:forLight(a)),d=okD(b?b.toLowerCase():forDark(a));return m===0||m===1?`<span style="color:${m?d:l}">${t}</span>`:`<span class="tc" style="--cl:${l};--cd:${d}">${t}</span>`});
+const rich=s=>richM(s);
+const dual=v=>`<span class="pv1"><small>ตัวอย่างโหมดสว่าง</small>${richM(v,0)}</span><span class="pv2"><small>ตัวอย่างโหมดมืด</small>${richM(v,1)}</span>`;
+const plain=s=>String(s??'').replace(CR,(m,a,b,t)=>t);
 const col=c=>/^#[0-9a-f]{6}$/i.test(c||'')?c:'#1d4fd8';
 const D=(d,o)=>d?new Date(d).toLocaleString('th-TH',o||{dateStyle:'medium',timeStyle:'short'}):'';
 const cid=localStorage.getItem('cid')||(()=>{const v=crypto.randomUUID();localStorage.setItem('cid',v);return v})();
@@ -306,9 +377,11 @@ function toggleTheme(){const d=document.documentElement,t=d.dataset.theme=='dark
 const logoUrl=()=>safe(S.logo_url||S.hero_image);
 const setLogo=()=>{const u=logoUrl(),i=$('#lg');if(u){i.src=u;i.hidden=false}};
 let CT,CI=0;
-const car=b=>b.length?`<div class="car" id="car" aria-roledescription="carousel"><div class="trk">${b.map(x=>{const u=safe(x.link_url),i=`<img referrerpolicy="no-referrer" src="${esc(x.image_url)}" alt="${esc(x.title||'แบนเนอร์')}" loading="lazy">`;return u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${i}</a>`:`<div>${i}</div>`}).join('')}</div>${b.length>1?`<button class="cp" aria-label="ก่อนหน้า">‹</button><button class="cn" aria-label="ถัดไป">›</button><div class="dt">${b.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>`:'';
+const car=b=>b.length?`<div class="car" id="car" aria-roledescription="carousel"><div class="trk">${b.map(x=>{const u=safe(x.link_url),i=`<img referrerpolicy="no-referrer" src="${esc(x.image_url)}" alt="${esc(x.title||'แบนเนอร์')}" loading="eager">`;return u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${i}</a>`:`<div>${i}</div>`}).join('')}</div>${b.length>1?`<button class="cp" aria-label="ก่อนหน้า">‹</button><button class="cn" aria-label="ถัดไป">›</button><div class="dt">${b.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>`:''}</div>`:'';
 function initCar(){clearInterval(CT);const c=$('#car');if(!c)return;const t=c.querySelector('.trk'),n=t.children.length;if(n<2)return;CI=0;
-  const go=i=>{CI=(i+n)%n;t.style.transform=`translateX(-${CI*100}%)`;c.querySelectorAll('.dt i').forEach((d,k)=>d.classList.toggle('on',k==CI))},st=()=>{clearInterval(CT);CT=setInterval(()=>go(CI+1),5000)};
+  const fit=()=>{const s=t.children[CI];if(s&&s.offsetHeight)c.style.height=s.offsetHeight+'px'};
+  t.addEventListener('load',fit,true);onresize=()=>{if(c.isConnected)fit()};fit();
+  const go=i=>{CI=(i+n)%n;t.style.transform=`translateX(-${CI*100}%)`;fit();c.querySelectorAll('.dt i').forEach((d,k)=>d.classList.toggle('on',k==CI))},st=()=>{clearInterval(CT);CT=setInterval(()=>go(CI+1),5000)};
   st();c.onmouseenter=()=>clearInterval(CT);c.onmouseleave=st;
   let x0=null,moved=false;
   c.onpointerdown=e=>{if(e.target.closest('button'))return;x0=e.clientX;moved=false;clearInterval(CT)};
@@ -503,14 +576,40 @@ async function apply(ev,rid){
 }
 
 /* ---------- Contact & Footer ---------- */
+const lbl=x=>String(x.label||'').split('|')[0].trim();
+const CK={
+ discord:['#5865f2','<path d="M7.5 7.5c3-1.4 6-1.4 9 0 1.8 2.8 2.7 5.6 2.7 8.5-1.6 1.3-3.3 1.9-3.3 1.9l-1-1.6M7.5 7.5C5.7 10.3 4.8 13.1 4.8 16c1.6 1.3 3.3 1.9 3.3 1.9l1-1.6M8.5 16.3c2.3.9 4.7.9 7 0"/><circle cx="9.3" cy="12.4" r="1.2"/><circle cx="14.7" cy="12.4" r="1.2"/>','เข้าร่วมเซิร์ฟเวอร์ Discord'],
+ instagram:['#e1306c','<rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="17" cy="7" r=".6"/>','ติดตามข่าวสาร & ผลงาน'],
+ facebook:['#1877f2','<path d="M14 8h2V4h-2a4 4 0 00-4 4v2H8v4h2v6h4v-6h2l1-4h-3V8z"/>','ติดตามข่าวสาร'],
+ line:['#06c755','<path d="M12 4c4.4 0 8 2.8 8 6.3s-3.6 6.3-8 6.3c-.6 0-1.2-.1-1.7-.2L7 19v-3.2C5.200 14.700 4 12.700 4 10.300 4 6.800 7.600 4 12 4z"/>','สอบถาม / แจ้งปัญหา'],
+ youtube:['#ff0000','<rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10.500 9.500l4 2.500-4 2.500z"/>','ดูคลิปการแสดง'],
+ tiktok:['#25a6c8','<path d="M14 4v10.500a3 3 0 11-3-3M14 4c.4 2.300 1.900 3.800 4 4"/>','ดูคลิปสั้น'],
+ link:['#6ea8ff','<path d="M10 14a4 4 0 005.700 0l3-3a4 4 0 00-5.700-5.700l-1 1M14 10a4 4 0 00-5.700 0l-3 3a4 4 0 005.700 5.700l1-1"/>','เปิดลิงก์']};
+const CKI=n=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${CK[n][1]}</svg>`;
+const ckind=u=>/discord/i.test(u)?'discord':/instagram/i.test(u)?'instagram':/facebook|fb\.com/i.test(u)?'facebook':/line\.me|lin\.ee/i.test(u)?'line':/youtu/i.test(u)?'youtube':/tiktok/i.test(u)?'tiktok':'link';
 async function contact(){
   const c=await q(db.from('contact_links').select('*').order('sort'));
-  view(`<h1>${ico('contact')}ติดต่อวง</h1><p class="gold"><b>FANGWITTAYAYON SCHOOL MARCHING BAND</b><br>โรงเรียนฝางวิทยายน</p><div class="btns">${c.filter(x=>safe(x.url)).map(x=>`<a class="btn p" href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a>`).join('')}</div>${c.length?'':empty('ยังไม่มีช่องทางติดต่อ')}`);
+  const g=k=>String(S[k]||'').trim(),bg=safe(g('ct_bg')),pf=g('ct_pf_name'),pfi=safe(g('ct_pf_img')),notes=g('ct_notes').split('\n').map(s=>s.trim()).filter(Boolean),
+    two=g('ct_layout')!='คอลัมน์เดียว',list=g('ct_style')=='แถวเดียว (ลิสต์)',ph=g('ct_phone'),em=g('ct_email');
+  const hx=v=>/^#[0-9a-f]{6}$/i.test(v||'')?v:'',BT={discord:'เข้าร่วมเซิร์ฟเวอร์',instagram:'ติดตามเลย',facebook:'ติดตาม',line:'แอดไลน์',youtube:'ดูคลิป',tiktok:'ดูคลิป',link:'เปิดลิงก์'},
+    ft=g('ct_feature'),showBtn=g('ct_btn')!='ซ่อน';
+  const cards=c.filter(x=>x.active!==false&&safe(x.url)).map(x=>{const[a,...b]=String(x.label).split('|'),kd=ckind(x.url),k=CK[kd],ac=hx(x.accent),bc=ac||k[0];
+    const big=x.size=='ใหญ่เต็มแถว'||(x.size!='เล็ก'&&!ft.startsWith('เท่า')&&!ft.startsWith('ตั้งเอง')&&(kd=='discord'||kd=='instagram')),
+      gr=!ac&&kd=='instagram'?'linear-gradient(135deg,#f58529,#dd2a7b 45%,#8134af 75%,#515bd4)':!ac&&kd=='discord'?'linear-gradient(135deg,#5865f2,#7983f5 60%,#9b8cff)':'',
+      ic=safe(x.icon_url)?`<img class="cic" referrerpolicy="no-referrer" src="${esc(safe(x.icon_url))}" alt="">`:`<svg viewBox="0 0 24 24" aria-hidden="true">${k[1]}</svg>`;
+    return`<a class="ctc${big?' big':''}" style="--bc:${bc}${gr?`;--g:${gr}`:''}" href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer"><i>${ic}</i><div><b>${esc(a.trim())}</b><small>${esc(b.join('|').trim()||k[2])}</small></div>${big&&showBtn?`<span class="cgo">${esc((x.btn_text||'').trim()||BT[kd])} →</span>`:''}</a>`}).join('');
+  const th={'ม่วง (Discord)':'t-p','ชมพู (Instagram)':'t-i','เขียวมิ้นต์':'t-g','ขาวเรียบ':'t-w'}[g('ct_theme')]||'',dc={'นูน 3 มิติ':'d2','เรืองแสงตามสี':'d3','เส้นขอบเรียบ':'d4'}[g('ct_deco')]||'',
+    cr={'มนปานกลาง':'16px','เหลี่ยมเล็กน้อย':'8px'}[g('ct_round')]||'24px',cn=parseInt(g('ct_cols'))||0,dh=g('ct_dc_handle'),
+    dcc=dh?`<div class="ctb dch"><span>${CKI('discord')}Discord: <b>${esc(dh)}</b></span><button type="button" onclick="navigator.clipboard.writeText(${esc(JSON.stringify(dh))}).then(()=>toast('คัดลอกแล้ว'),()=>toast('คัดลอกไม่สำเร็จ',1))">คัดลอก</button></div>`:'';
+  const info=(ph||em)?`<div class="ctb cti">${ph?`<div><b><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>โทร</b><a href="tel:${esc(ph.replace(/[^\d+]/g,''))}">${esc(ph)}</a></div>`:''}${em?`<div><b>${ico('contact')}อีเมล</b><a href="mailto:${esc(em)}">${esc(em)}</a></div>`:''}</div>`:'';
+  const nb=notes.length?`<div class="ctb"><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>${esc(g('ct_note_title')||'ข้อมูลเพิ่มเติม')}</h3><ul>${notes.map(n=>`<li>${rich(n)}</li>`).join('')}</ul></div>`:'';
+  const pc=pf?`<div class="pfc">${pfi?`<img referrerpolicy="no-referrer" src="${esc(pfi)}" alt="">`:''}<div><h2>${esc(plain(pf))}</h2><p>${rich(g('ct_pf_desc'))}</p></div></div>`:'';
+  view(`<div class="ctw${bg?' hb':''} ${th}" style="--cr:${cr}">${bg?`<img class="cbg" referrerpolicy="no-referrer" src="${esc(bg)}" alt="">`:''}<div class="ct${two?' two':''}"><div><h1>${rich(g('ct_title')||'ติดต่อเราทาง')}<span class="gt">${esc(plain(g('ct_name')||'FANGWIT BAND'))}</span></h1><p class="ds">${rich(g('ct_desc')||'FANGWITTAYAYON SCHOOL MARCHING BAND\nโรงเรียนฝางวิทยายน')}</p>${info}${nb}</div><div><div class="ctl${list?' ls':''} ${dc}"${cn?` style="grid-template-columns:repeat(${cn},1fr)"`:''}>${cards||empty('ยังไม่มีช่องทางติดต่อ')}</div>${pc}${dcc}</div></div></div>`);
 }
 async function foot(){
-  let c=[];try{c=await q(db.from('contact_links').select('*').order('sort'))}catch{}
+  let c=[];try{c=(await q(db.from('contact_links').select('*').order('sort'))).filter(x=>x.active!==false)}catch{}
   fab(c);
-  $('#foot').innerHTML=`<b>FANGWIT BAND</b><span>FANGWITTAYAYON SCHOOL MARCHING BAND</span>${c.filter(x=>safe(x.url)).slice(0,4).map(x=>`<a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a>`).join('')}<a class="sp" href="#/admin" aria-label="เข้าสู่ระบบแอดมิน" style="opacity:.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></a>`;
+  $('#foot').innerHTML=`<b>FANGWIT BAND</b><span>FANGWITTAYAYON SCHOOL MARCHING BAND</span>${c.filter(x=>safe(x.url)).slice(0,4).map(x=>`<a href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer">${esc(lbl(x))}</a>`).join('')}<a class="sp" href="#/admin" aria-label="เข้าสู่ระบบแอดมิน" style="opacity:.5"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></a>`;
 }
 
 /* ---------- Admin ---------- */
@@ -526,7 +625,7 @@ const T={
   applications:{t:'ผู้สมัคร',noadd:1,l:r=>`${r.full_name} · ${r.instrument||''} · ${r.status}`,f:[['full_name','ชื่อ-นามสกุล'],['nickname','ชื่อเล่น'],['grade','ชั้น'],['room','ห้อง'],['instrument','เครื่องดนตรี'],['experience','ประสบการณ์','area'],['contact','ช่องทางติดต่อ'],['message','ข้อความ','area'],['answers','คำตอบช่องที่เพิ่มเอง','ro'],['status','สถานะ','sel:รอตรวจสอบ,ติดต่อแล้ว,ผ่านคัดเลือก,ไม่ผ่าน']]},
   comments:{t:'ความคิดเห็น',noadd:1,l:r=>`${r.hidden?'(ซ่อน) ':''}${r.name}: ${r.body}`,f:[['name','ชื่อ'],['body','ข้อความ','area'],['hidden','ซ่อนความคิดเห็น','bool']]},
   reports:{t:'รายงาน',noadd:1,l:r=>`[${r.status}] ${r.target_type}: ${r.reason}`,f:[['target_type','ประเภท'],['target_id','รหัสเนื้อหา'],['reason','เหตุผล','area'],['status','สถานะ',ST]]},
-  contact_links:{t:'ช่องทางติดต่อ',o:'sort',asc:1,l:r=>r.label+' → '+r.url,f:[['label','ชื่อช่องทาง','text',1],['url','URL','url',1],['sort','ลำดับ','num']]},
+  contact_links:{t:'ช่องทางติดต่อ',o:'sort',asc:1,l:r=>r.label+' → '+r.url+(r.active===false?' (ซ่อน)':''),f:[['label','ชื่อช่องทาง (ใส่คำอธิบายใต้ชื่อได้ เช่น Discord|เข้าร่วมเซิร์ฟเวอร์วง)','text',1],['url','URL','url',1],['btn_text','ข้อความบนปุ่ม (การ์ดใหญ่) เช่น เข้าร่วมเซิร์ฟเวอร์ — เว้นว่าง = ค่าเริ่มต้น'],['size','ขนาดการ์ด','sel:ตามค่าอัตโนมัติ,ใหญ่เต็มแถว,เล็ก'],['accent','สีการ์ด','clr'],['icon_url','ไอคอนของเราเอง (ลิงก์รูป) เว้นว่าง = ไอคอนตามแพลตฟอร์ม','img'],['active','แสดงบนเว็บ','bool'],['sort','ลำดับ','num']]},
 };
 const COLORS=[['c_cta_bg','ปุ่มสมัครเข้าวง (พื้น)','#1d5fe0'],['c_cta_text','ปุ่มสมัครเข้าวง (ตัวอักษร)','#ffffff'],['c_btn_bg','ปุ่มรองสีขาว (พื้น)','#ffffff'],['c_btn_text','ปุ่มรอง (ตัวอักษร)','#0b2a7a'],['c_btn_border','ปุ่มรอง (เส้นขอบ)','#3b82f6'],['c_main_bg','ปุ่มทึบอื่น ๆ เช่น บันทึก/ส่ง (พื้น)','#1d5fe0'],['c_main_text','ปุ่มทึบอื่น ๆ (ตัวอักษร)','#ffffff'],['c_header','แถบเมนูด้านบน','#0b2a7a'],['c_heading','หัวข้อ (โหมดสว่าง)','#0b2a7a'],['c_text','ตัวอักษรทั่วไป (โหมดสว่าง)','#0f172a']];
 function applyColors(){
@@ -553,7 +652,7 @@ let ROWS=[];
 async function adm(k){
   at=k;view(empty('กำลังโหลด…'));
   try{
-    if(k=='site'){await settings();return view(panel()+`<form onsubmit="return saveSite(event)">${SITE.map(f=>fld(f,S[f[0]],1)).join('')}${colorFields()}<button>บันทึก</button></form>`)}
+    if(k=='site'){await settings();return view(panel()+`<form onsubmit="return saveSite(event)">${SITE.map(f=>fld(f,S[f[0]],1)).join('')}<h2>หน้าติดต่อเรา</h2><p><small>ช่องทางติดต่อ (Discord / Instagram ฯลฯ) เพิ่มได้ที่แท็บ "ช่องทางติดต่อ" ระบบจะเลือกไอคอนและสีให้ตามลิงก์</small></p>${CONTACT.map(f=>fld(f,S[f[0]],1)).join('')}${colorFields()}<button>บันทึก</button></form>`)}
     const c=T[k];ROWS=await q(db.from(k).select('*').order(c.o||'created_at',{ascending:!!c.asc}).limit(500));
     view(panel()+`<div class="row"><input placeholder="ค้นหา" aria-label="ค้นหา" oninput="document.querySelectorAll('.row[data-i]').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(this.value.toLowerCase()))">${c.noadd?'':`<button class="p" onclick="edit('${k}')">เพิ่ม</button>`}</div>${ROWS.map(r=>`<div class="row" data-i><span>${esc(plain(c.l(r)))}</span><button onclick="edit('${k}','${r.id}')">แก้ไข</button><button class="del" onclick="del('${k}','${r.id}')">ลบ</button></div>`).join('')||empty('ยังไม่มีข้อมูล')}`);
   }catch(e){console.error(e);view(panel()+'<p class="st err">โหลดไม่สำเร็จ</p>')}
@@ -562,14 +661,15 @@ const loc=v=>v?new Date(new Date(v)-new Date(v).getTimezoneOffset()*6e4).toISOSt
 let REF={};
 const fr=f=>`<div class="fr" data-key="${esc(f.key)}"><input class="fl" value="${esc(f.label)}" placeholder="ชื่อช่อง (จำเป็น)" aria-label="ชื่อช่อง"><select class="ft" aria-label="ชนิดช่อง">${[['text','ข้อความสั้น'],['textarea','ข้อความยาว'],['select','ตัวเลือก'],['category','เลือกหมวดเครื่องดนตรี (มีรูป)']].map(([a,b])=>`<option value="${a}" ${a==f.type?'selected':''}>${b}</option>`).join('')}</select><input class="fo" value="${esc(f.opts||'')}" placeholder="ตัวเลือก คั่นด้วย , (เฉพาะชนิดตัวเลือก)" aria-label="ตัวเลือก"><label class="ck"><input type="checkbox" class="fq" ${f.req?'checked':''}> จำเป็นต้องกรอก</label><button type="button" class="del" onclick="this.closest('.fr').remove()">ลบช่องนี้</button></div>`;
 function fbAdd(b){b.previousElementSibling.insertAdjacentHTML('beforeend',fr({key:'f_'+Math.random().toString(36).slice(2,8),label:'',type:'text'}))}
-const COLORABLE=['title','body','description','requirements','intro','bio','experience','hero_title','hero_subtitle','about'];
-const cbar=v=>`<span class="cbar"><input type="color" value="#e11d48" aria-label="เลือกสีตัวอักษร"><button type="button" onclick="paint(this)">ใส่สีคำที่เลือก</button><button type="button" onclick="paint(this,1)">ล้างสี</button></span><small>ลากเลือกคำในช่อง แล้วกด "ใส่สีคำที่เลือก"</small><span class="cprev">${rich(v)}</span>`;
+const COLORABLE=['title','body','description','requirements','intro','bio','experience','hero_title','hero_subtitle','about','ct_title','ct_desc'];
+const CONTACT=[['ct_title','หัวข้อหน้าติดต่อ (เช่น ติดต่อเราทาง)'],['ct_name','ชื่อเด่นสีไล่เฉด (เช่น FANGWIT BAND)'],['ct_desc','ข้อความแนะนำ','area'],['ct_bg','ภาพพื้นหลังหน้าติดต่อ (เว้นว่าง = ไม่ใช้)','img'],['ct_layout','การจัดวาง','sel:สองคอลัมน์,คอลัมน์เดียว'],['ct_style','รูปแบบการ์ดช่องทางติดต่อ','sel:การ์ดใหญ่,แถวเดียว (ลิสต์)'],['ct_theme','โทนสีกล่องพื้นหลัง','sel:ฟ้าอ่อน,ม่วง (Discord),ชมพู (Instagram),เขียวมิ้นต์,ขาวเรียบ'],['ct_feature','การ์ดใหญ่เด่น','sel:อัตโนมัติ (Discord + Instagram ใหญ่),เท่ากันหมด,ตั้งเองทีละช่องทาง'],['ct_cols','จำนวนคอลัมน์การ์ดเล็ก','sel:อัตโนมัติ,1 คอลัมน์,2 คอลัมน์,3 คอลัมน์'],['ct_deco','สไตล์การ์ด','sel:สีอ่อนนุ่ม,นูน 3 มิติ,เรืองแสงตามสี,เส้นขอบเรียบ'],['ct_round','ความมนของการ์ด','sel:มนมาก,มนปานกลาง,เหลี่ยมเล็กน้อย'],['ct_btn','ปุ่มบนการ์ดใหญ่','sel:แสดง,ซ่อน'],['ct_dc_handle','ชื่อ Discord ให้กดคัดลอก (เว้นว่าง = ไม่แสดง)'],['ct_phone','เบอร์โทร (เว้นว่าง = ไม่แสดง)'],['ct_email','อีเมล (เว้นว่าง = ไม่แสดง)'],['ct_note_title','หัวข้อกล่องข้อความ (เช่น ปัญหาที่พบบ่อย)'],['ct_notes','รายการในกล่อง (บรรทัดละ 1 ข้อ เว้นว่าง = ไม่แสดงกล่อง)','area'],['ct_pf_img','รูปโปรไฟล์วง (การ์ดโปรไฟล์)','img'],['ct_pf_name','ชื่อบนการ์ดโปรไฟล์ (เว้นว่าง = ไม่แสดงการ์ด)'],['ct_pf_desc','คำอธิบายการ์ดโปรไฟล์','area']];
+const cbar=v=>`<span class="cbar"><label class="ck">สีโหมดสว่าง <input type="color" class="c1" value="#0b2a7a" aria-label="สีตัวอักษรโหมดสว่าง"></label><label class="ck">สีโหมดมืด <input type="color" class="c2" value="#ffffff" aria-label="สีตัวอักษรโหมดมืด"></label><label class="ck"><input type="checkbox" class="cs"> ใช้สีเดียวกันทั้ง 2 โหมด</label><button type="button" onclick="paint(this)">ใส่สีคำที่เลือก</button><button type="button" onclick="paint(this,1)">ล้างสี</button></span><small>ลากเลือกคำในช่อง แล้วกด "ใส่สีคำที่เลือก" — ตั้งสีโหมดสว่างและโหมดมืดแยกกันได้ จะได้เห็นชัดทั้งสองโหมด (ระบบจะปรับสีที่จางหรือเข้มเกินไปให้อ่านออกในแต่ละโหมดเสมอ ดูตัวอย่างทั้ง 2 โหมดด้านล่าง)</small><div class="cprev">${dual(v)}</div>`;
 function paint(b,clear){
-  const w=b.closest('.cw'),i=w.querySelector('.ct-in'),c=w.querySelector('.cbar input').value,a=i.selectionStart,z=i.selectionEnd;
+  const w=b.closest('.cw'),i=w.querySelector('.ct-in'),c1=w.querySelector('.c1').value,c2=w.querySelector('.c2').value,tag=w.querySelector('.cs').checked?c1:c1+'|'+c2,a=i.selectionStart,z=i.selectionEnd;
   if(clear)i.value=plain(i.value);
-  else{if(a==z)return toast('ลากเลือกคำที่ต้องการใส่สีก่อน',1);const sel=plain(i.value.slice(a,z));if(/\[|\]/.test(sel))return toast('เลือกเฉพาะข้อความ ไม่รวมรหัสสีเดิม (หรือกดล้างสีก่อน)',1);i.value=i.value.slice(0,a)+`[${c}]${sel}[/]`+i.value.slice(z)}
-  w.querySelector('.cprev').innerHTML=rich(i.value)}
-const prevC=i=>i.closest('.cw').querySelector('.cprev').innerHTML=rich(i.value);
+  else{if(a==z)return toast('ลากเลือกคำที่ต้องการใส่สีก่อน',1);const sel=plain(i.value.slice(a,z));if(/\[|\]/.test(sel))return toast('เลือกเฉพาะข้อความ ไม่รวมรหัสสีเดิม (หรือกดล้างสีก่อน)',1);i.value=i.value.slice(0,a)+`[${tag}]${sel}[/]`+i.value.slice(z)}
+  w.querySelector('.cprev').innerHTML=dual(i.value)}
+const prevC=i=>i.closest('.cw').querySelector('.cprev').innerHTML=dual(i.value);
 function fld([k,l,t='text',req],v,colorable){
   const n=`name="${k}"${req?' required':''}`,PL=req?' placeholder="จำเป็น"':'',Q=req?' <small class="rq">(จำเป็น)</small>':'';
   if(colorable&&COLORABLE.includes(k))return`<div class="cw vsrc"><label>${l}${t=='area'?`<textarea class="ct-in" ${n}${PL} oninput="prevC(this)">${esc(v)}</textarea>`:`<input class="ct-in" ${n}${PL} value="${esc(v)}" oninput="prevC(this)">`}</label>${cbar(v)}</div>`;
@@ -581,6 +681,7 @@ function fld([k,l,t='text',req],v,colorable){
 <label class="vf" hidden><input type="file" accept="video/mp4,video/webm" onchange="upv(this)"><progress hidden max="1"></progress><small>ไม่เกิน 50 MB ถ้าใหญ่กว่านี้ให้ใช้ลิงก์แทน</small></label><div class="vp">${v?embed(v):''}</div></div>`;
   if(t=='ro')return v&&Object.keys(v).length?`<div><b>${l}</b><pre class="ro">${esc(Object.entries(v).map(([a,b])=>a+': '+b).join('\n'))}</pre></div>`:'';
   if(t=='fb'){const rows=v&&v.length?v:DEF;return`<div class="fbw"><b>${l}</b><div class="fbl">${rows.map(fr).join('')}</div><button type="button" onclick="fbAdd(this)">+ เพิ่มช่อง</button></div>`}
+  if(t=='clr'){const on=/^#[0-9a-f]{6}$/i.test(v||'');return`<div class="cset"><span>${l}</span><input type="color" name="${k}" value="${on?v:'#5865f2'}" aria-label="${l}" oninput="this.nextElementSibling.firstElementChild.checked=false"><label class="ck"><input type="checkbox" name="${k}_def" ${on?'':'checked'}> ใช้สีตามแพลตฟอร์ม</label></div>`}
   if(t=='dt')return`<label>${l}${Q}<input type="datetime-local" ${n} value="${loc(v||(req?Date.now():''))}"></label>`;
   if(t=='date')return`<label>${l}${Q}<input type="date" ${n} value="${esc(v)}"></label>`;
   if(t=='num')return`<label>${l}${Q}<input type="number" ${n} value="${esc(v)}"></label>`;
@@ -603,6 +704,7 @@ async function save(ev,k,id){
     else if(t=='num')v=v===''?null:+v;
     else if(t=='dt')v=v?new Date(v).toISOString():null;
     else if(t=='url'||t=='vid'||t=='img'){if(t=='vid'&&!v)return toast('กรุณาใส่ลิงก์ หรืออัปโหลดไฟล์วิดีโอก่อน',1),false;if(v&&!safe(v))return toast('ลิงก์ไม่ถูกต้อง ต้องขึ้นต้นด้วย http:// หรือ https://',1),false;v=v?safe(v):null}
+    else if(t=='clr')v=f.has(key+'_def')?null:f.get(key);
     else if(t=='ro')continue;
     else if(t=='fb'){v=[...ev.target.querySelectorAll('.fr')].map(r=>({key:r.dataset.key,label:r.querySelector('.fl').value.trim(),type:r.querySelector('.ft').value,opts:r.querySelector('.fo').value.trim(),req:r.querySelector('.fq').checked})).filter(x=>x.label);if(!v.length)v=null}
     else if(t=='socials'){const a=[];for(const line of(v||'').split('\n').filter(x=>x.trim())){const[l,...u]=line.split('|'),s=safe(u.join('|'));if(!l.trim()||!s)return toast('ช่องทางติดต่อไม่ถูกต้อง: '+line,1),false;a.push({label:l.trim(),url:s})}v=a}
@@ -613,9 +715,12 @@ async function save(ev,k,id){
   try{await q(id?db.from(k).update(o).eq('id',id):db.from(k).insert(o));$('#dlg').close();toast('บันทึกแล้ว');adm(k)}catch(e){console.error(e);toast('บันทึกไม่สำเร็จ: '+(e.message||''),1);b.disabled=false}
   return false;
 }
-async function del(k,id){if(!confirm('ลบรายการนี้ถาวร? ไม่สามารถกู้คืนได้'))return;try{await q(db.from(k).delete().eq('id',id));toast('ลบแล้ว');adm(k)}catch{toast('ลบไม่สำเร็จ',1)}}
+const ask=(msg,ok='ลบ')=>new Promise(r=>{const d=document.createElement('dialog');d.className='cfm';d.setAttribute('aria-label','ยืนยันการลบ');
+  d.innerHTML=`<h2>ยืนยันการลบ</h2><p>${msg}</p><div class="btns" style="justify-content:flex-end"><button type="button" data-v="0">ยกเลิก</button><button type="button" class="dbtn" data-v="1">${ok}</button></div>`;
+  let v=false;d.onclick=e=>{const b=e.target.closest('[data-v]');if(b){v=b.dataset.v=='1';d.close()}};d.onclose=()=>{d.remove();r(v)};document.body.append(d);d.showModal()});
+async function del(k,id){const r=ROWS.find(x=>x.id==id),nm=r?plain(T[k].l(r)):'';if(!await ask(`ต้องการลบ${esc(T[k].t)}${nm?` “<b>${esc(nm)}</b>”`:''} ใช่ไหม?<br><small>ลบแล้วจะกู้คืนไม่ได้</small>`))return;try{await q(db.from(k).delete().eq('id',id));toast('ลบแล้ว');adm(k)}catch{toast('ลบไม่สำเร็จ',1)}}
 async function saveSite(ev){ev.preventDefault();const f=new FormData(ev.target);
-  const rows=[...SITE.map(([k])=>({key:k,value:f.get(k)||''})),...COLORS.map(([k])=>({key:k,value:f.has(k+'_def')?'':f.get(k)}))];
+  const rows=[...[...SITE,...CONTACT].map(([k])=>({key:k,value:f.get(k)||''})),...COLORS.map(([k])=>({key:k,value:f.has(k+'_def')?'':f.get(k)}))];
   try{await q(db.from('site_settings').upsert(rows,{onConflict:'key'}));await settings();applyColors();setLogo();toast('บันทึกแล้ว')}catch(e){console.error(e);toast('บันทึกไม่สำเร็จ: '+(e.message||''),1)}return false}
 const MB=1048576,hex=async(f,n=12)=>[...new Uint8Array(await f.slice(0,n).arrayBuffer())].map(x=>x.toString(16).padStart(2,'0')).join('');
 const sniff=async f=>{const h=await hex(f);return h.startsWith('ffd8ff')?'image/jpeg':h.startsWith('89504e47')?'image/png':(h.startsWith('52494646')&&h.slice(16,24)=='57454250')?'image/webp':''};
@@ -672,7 +777,7 @@ async function upv(inp){
 /* ---------- Floating button ---------- */
 const FI={ig:'<rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/>',fb:'<path d="M14 8h2V4h-2a4 4 0 00-4 4v2H8v4h2v6h4v-6h2l1-4h-3V8z"/>',ct:'<path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/>',up:'<path d="M12 19V6M6 12l6-6 6 6"/>'};
 function fab(c){
-  const it=[];for(const x of c){const u=safe(x.url);if(!u)continue;const k=/instagram/i.test(u)?'ig':/facebook|fb\.com/i.test(u)?'fb':'';if(k)it.push(`<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(x.label)}"><svg viewBox="0 0 24 24">${FI[k]}</svg></a></li>`)}
+  const it=[];for(const x of c){const u=safe(x.url);if(!u)continue;const k=/instagram/i.test(u)?'ig':/facebook|fb\.com/i.test(u)?'fb':'';if(k)it.push(`<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(lbl(x))}"><svg viewBox="0 0 24 24">${FI[k]}</svg></a></li>`)}
   it.push(`<li><a href="#/contact" aria-label="ติดต่อวง"><svg viewBox="0 0 24 24">${FI.ct}</svg></a></li>`,`<li><button aria-label="กลับขึ้นด้านบน" onclick="scrollTo({top:0,behavior:'smooth'})"><svg viewBox="0 0 24 24">${FI.up}</svg></button></li>`);
   $('#fl').innerHTML=it.join('');const F=$('#fab'),t=o=>{F.classList.toggle('open',o);$('#fb').setAttribute('aria-expanded',o)};
   $('#fb').onclick=e=>{e.stopPropagation();t(!F.classList.contains('open'))};
